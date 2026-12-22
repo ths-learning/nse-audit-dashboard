@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>教師專業發展｜校本國安教育檢視</title>
+<title>教師專業發展｜校本國安教育比對表</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -20,37 +20,111 @@
     <div class="hero-top">
       <div>
         <h1>教師專業發展</h1>
-        <div class="hero-sub">行政／功能小組國家安全教育及國民教育落實紀錄</div>
+        <div class="hero-sub">行政／功能小組對照教育局 2025《香港國家安全教育課程框架》四大範疇及五類建議學習活動</div>
       </div>
       <span class="badge badge-done">共 1 筆紀錄</span>
     </div>
     <div class="pill-row">
-      <span class="pill pill-miss">✗ 計劃書</span>
-      <span class="pill pill-ok">✓ 報告／活動紀錄</span>
-      <span class="pill pill-miss">✗ 會議紀錄</span>
+      <span class="pill ">— 教學進度表（0筆）</span>
+      <span class="pill pill-ok">✓ 計劃／報告（1筆）</span>
+      <span class="pill pill-miss">✗ 會議記錄（0筆）</span>
     </div>
   </section>
 
   <section class="panel">
-    <h2>一、主要涵蓋國安及國民教育範疇</h2>
+    <h2>一、教育局 2025 總框架 vs 本組文件比對表（三表切換）</h2>
+    
+    <div class="cmp-bar">
+      <div class="cmp-tabs">
+        <button class="cmp-tab active" data-target="tbl-sow" onclick="switchCmp(this,'tbl-sow')">📘 教學進度表比對表 <span class="tab-cnt">0/9</span></button>
+        <button class="cmp-tab" data-target="tbl-pr" onclick="switchCmp(this,'tbl-pr')">📋 計劃／報告比對表 <span class="tab-cnt">1/9</span></button>
+        <button class="cmp-tab" data-target="tbl-mtg" onclick="switchCmp(this,'tbl-mtg')">🗒️ 會議記錄比對表 <span class="tab-cnt">0/9</span></button>
+      </div>
+      <button class="cmp-all-btn" id="btn-show-all-cmp" onclick="toggleAllCmp()">展開全部三表（會議檢視）</button>
+    </div>
+
+    <div class="cmp-panel" id="tbl-sow">
+      <div class="cmp-header">
+        <h3>📘 教學進度表比對表（教育局 2025 框架 vs 教學進度表）</h3>
+        <span class="cmp-stat">共 0 筆進度表證據｜已對應 0 / 9 項框架內容</span>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead><tr><th style="width:36%">教育局 2025 框架要求</th><th style="width:49%">本科／組「教學進度表」對應紀錄</th><th style="width:15%;text-align:center">比對狀態</th></tr></thead>
+          <tbody><tr><td><div class="fw-tag">學習範疇一</div><div class="fw-title">國家概要</div><div class="fw-desc">國家歷史和民族、國家象徵、中華文化、國家地理、政治體制、國家成就等</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">學習範疇二</div><div class="fw-title">總體國家安全觀</div><div class="fw-desc">「一個總體」、「五大要素」、「五個統籌」、國家安全重點領域、居安思危、創新科技與人類命運共同體</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">學習範疇三</div><div class="fw-title">《憲法》、「一國兩制」、《香港基本法》與國家安全</div><div class="fw-desc">國家和香港特區維護國家安全的憲制責任、《香港國安法》與《維護國家安全條例》、維護國安機構</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">學習範疇四</div><div class="fw-title">法律保障的權利與維護國家安全的義務</div><div class="fw-desc">法治觀念、守法意識、公民責任、愛國愛港、國民身份認同與價值觀教育</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動一</div><div class="fw-title">課堂學習</div><div class="fw-desc">把國家安全教育學習元素與各科目學習內容「有機結合、自然連繫」</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動二</div><div class="fw-title">延伸學習活動</div><div class="fw-desc">早會、國旗下講話、升旗禮、專題研習、展板、工作坊、講座等多元化校本活動</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動三</div><div class="fw-title">比賽活動</div><div class="fw-desc">配合《基本法》頒布紀念日、全民國家安全教育日等舉辦問答、徵文、演講等比賽</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動四</div><div class="fw-title">參觀及考察活動</div><div class="fw-desc">參觀國家安全展覽廳、博物館、抗戰歷史遺址、公署等實地學習</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動五</div><div class="fw-title">內地交流</div><div class="fw-desc">籌辦內地交流團、姊妹學校交流、紅色資源及大灣區參訪活動</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cmp-panel hidden" id="tbl-pr">
+      <div class="cmp-header">
+        <h3>📋 計劃／報告比對表（教育局 2025 框架 vs 周年計劃及報告）</h3>
+        <span class="cmp-stat">計劃 0 筆、報告／顯證 1 筆｜齊備 0 項、單邊 1 項</span>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead><tr><th style="width:30%">教育局 2025 框架要求</th><th style="width:28%">校內「計劃書」對應紀錄</th><th style="width:28%">校內「報告／顯證」對應紀錄</th><th style="width:14%;text-align:center">比對狀態</th></tr></thead>
+          <tbody><tr><td><div class="fw-tag">學習範疇一</div><div class="fw-title">國家概要</div><div class="fw-desc">國家歷史和民族、國家象徵、中華文化、國家地理、政治體制、國家成就等</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>聯校教師專業發展日及教師退修會簽到表.pdf</strong> <span>(2025-26 · 第 1 頁)</span></div><div class="cell-ref-snip">Hr1LC Queen Maud Secondary S�ool Date: 251812025, 9:oOAM-t2:oONN Attendance List of Joint Scho�l Staff Development Day Topic:9:15-9:45團契敬拜&#x27;(10:00-12:0…</div></div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">學習範疇二</div><div class="fw-title">總體國家安全觀</div><div class="fw-desc">「一個總體」、「五大要素」、「五個統籌」、國家安全重點領域、居安思危、創新科技與人類命運共同體</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習範疇三</div><div class="fw-title">《憲法》、「一國兩制」、《香港基本法》與國家安全</div><div class="fw-desc">國家和香港特區維護國家安全的憲制責任、《香港國安法》與《維護國家安全條例》、維護國安機構</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習範疇四</div><div class="fw-title">法律保障的權利與維護國家安全的義務</div><div class="fw-desc">法治觀念、守法意識、公民責任、愛國愛港、國民身份認同與價值觀教育</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">建議活動一</div><div class="fw-title">課堂學習</div><div class="fw-desc">把國家安全教育學習元素與各科目學習內容「有機結合、自然連繫」</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">建議活動二</div><div class="fw-title">延伸學習活動</div><div class="fw-desc">早會、國旗下講話、升旗禮、專題研習、展板、工作坊、講座等多元化校本活動</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">建議活動三</div><div class="fw-title">比賽活動</div><div class="fw-desc">配合《基本法》頒布紀念日、全民國家安全教育日等舉辦問答、徵文、演講等比賽</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">建議活動四</div><div class="fw-title">參觀及考察活動</div><div class="fw-desc">參觀國家安全展覽廳、博物館、抗戰歷史遺址、公署等實地學習</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">建議活動五</div><div class="fw-title">內地交流</div><div class="fw-desc">籌辦內地交流團、姊妹學校交流、紅色資源及大灣區參訪活動</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cmp-panel hidden" id="tbl-mtg">
+      <div class="cmp-header">
+        <h3>🗒️ 會議記錄比對表（教育局 2025 框架 vs 科組會議紀錄）</h3>
+        <span class="cmp-stat">共 0 筆會議紀錄證據｜已記載 0 / 9 項框架內容</span>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead><tr><th style="width:36%">教育局 2025 框架要求</th><th style="width:49%">科組「會議紀錄」對應討論／檢討</th><th style="width:15%;text-align:center">比對狀態</th></tr></thead>
+          <tbody><tr><td><div class="fw-tag">學習範疇一</div><div class="fw-title">國家概要</div><div class="fw-desc">國家歷史和民族、國家象徵、中華文化、國家地理、政治體制、國家成就等</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習範疇二</div><div class="fw-title">總體國家安全觀</div><div class="fw-desc">「一個總體」、「五大要素」、「五個統籌」、國家安全重點領域、居安思危、創新科技與人類命運共同體</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習範疇三</div><div class="fw-title">《憲法》、「一國兩制」、《香港基本法》與國家安全</div><div class="fw-desc">國家和香港特區維護國家安全的憲制責任、《香港國安法》與《維護國家安全條例》、維護國安機構</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習範疇四</div><div class="fw-title">法律保障的權利與維護國家安全的義務</div><div class="fw-desc">法治觀念、守法意識、公民責任、愛國愛港、國民身份認同與價值觀教育</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動一</div><div class="fw-title">課堂學習</div><div class="fw-desc">把國家安全教育學習元素與各科目學習內容「有機結合、自然連繫」</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動二</div><div class="fw-title">延伸學習活動</div><div class="fw-desc">早會、國旗下講話、升旗禮、專題研習、展板、工作坊、講座等多元化校本活動</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動三</div><div class="fw-title">比賽活動</div><div class="fw-desc">配合《基本法》頒布紀念日、全民國家安全教育日等舉辦問答、徵文、演講等比賽</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動四</div><div class="fw-title">參觀及考察活動</div><div class="fw-desc">參觀國家安全展覽廳、博物館、抗戰歷史遺址、公署等實地學習</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動五</div><div class="fw-title">內地交流</div><div class="fw-desc">籌辦內地交流團、姊妹學校交流、紅色資源及大灣區參訪活動</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script>
+    let showAllCmp = false;
+    function switchCmp(btn, id) {
+      showAllCmp = false;
+      document.getElementById('btn-show-all-cmp').textContent = '展開全部三表（會議檢視）';
+      document.querySelectorAll('.cmp-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.cmp-panel').forEach(p => p.classList.toggle('hidden', p.id !== id));
+    }
+    function toggleAllCmp() {
+      showAllCmp = !showAllCmp;
+      if (showAllCmp) {
+        document.querySelectorAll('.cmp-panel').forEach(p => p.classList.remove('hidden'));
+        document.getElementById('btn-show-all-cmp').textContent = '切回單表分頁檢視';
+      } else {
+        const activeBtn = document.querySelector('.cmp-tab.active') || document.querySelector('.cmp-tab');
+        switchCmp(activeBtn, activeBtn.dataset.target);
+      }
+    }
+    </script>
+    
+  </section>
+
+  <section class="panel">
+    <h2>二、本組主要涉及國安及國民教育範疇</h2>
     <div class="field-grid"><span class="pill">一般國安／價值觀教育元素</span></div>
   </section>
 
   <section class="panel">
-    <h2>二、本組校內落實證據明細（共 1 筆）</h2>
+    <h2>三、本組全部校內證據明細（共 1 筆）</h2>
     
     <div class="filter-bar">
       <button class="f-btn active" onclick="filterEv(this,'')">全部（1）</button>
-      <button class="f-btn" onclick="filterEv(this,'計劃')">計劃（0）</button>
-      <button class="f-btn" onclick="filterEv(this,'報告')">報告（1）</button>
+      <button class="f-btn" onclick="filterEv(this,'教學進度表')">教學進度表（0）</button>
+      <button class="f-btn" onclick="filterEv(this,'計劃/報告')">計劃／報告（1）</button>
       <button class="f-btn" onclick="filterEv(this,'會議記錄')">會議記錄（0）</button>
       <input class="search-input" type="text" id="ev-q" placeholder="搜尋關鍵字或檔名…" oninput="applyEvFilter()">
     </div>
-    <div class="ev-list" id="ev-list"><div class="ev-card" data-dt="報告" data-search="聯校教師專業發展日及教師退修會簽到表.pdf hr1lc queen maud secondary s�ool date: 251812025, 9:ooam-t2:oonn attendance list of joint scho�l staff development day topic:9:15-9:45團契敬拜&#x27;(10:00-12:00國情教育－細味涼茶教師培訓活動）一店§ti刁勺達文l venue: qm school hall name time signature name time signature"><div class="ev-head"><span class="pill pill-ok">報告</span><span class="pill">2025-26</span><span class="ev-file">聯校教師專業發展日及教師退修會簽到表.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">Hr1LC Queen Maud Secondary S�ool Date: 251812025, 9:oOAM-t2:oONN Attendance List of Joint Scho�l Staff Development Day Topic:9:15-9:45團契敬拜&#x27;(10:00-12:00<mark>國情</mark>教育－細味涼茶教師培訓活動）一店§ti刁勺達文L Venue: QM School Hall Name Time Signature Name Time Signature</div></div></div>
+    <div class="ev-list" id="ev-list"><div class="ev-card" data-bk="計劃/報告" data-search="聯校教師專業發展日及教師退修會簽到表.pdf hr1lc queen maud secondary s�ool date: 251812025, 9:ooam-t2:oonn attendance list of joint scho�l staff development day topic:9:15-9:45團契敬拜&#x27;(10:00-12:00國情教育－細味涼茶教師培訓活動）一店§ti刁勺達文l venue: qm school hall name time signature name time signature"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">聯校教師專業發展日及教師退修會簽到表.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">Hr1LC Queen Maud Secondary S�ool Date: 251812025, 9:oOAM-t2:oONN Attendance List of Joint Scho�l Staff Development Day Topic:9:15-9:45團契敬拜&#x27;(10:00-12:00<mark>國情</mark>教育－細味涼茶教師培訓活動）一店§ti刁勺達文L Venue: QM School Hall Name Time Signature Name Time Signature</div></div></div>
     <script>
-    let curDt = '';
-    function filterEv(btn, dt) {
-      curDt = dt;
+    let curBk = '';
+    function filterEv(btn, bk) {
+      curBk = bk;
       btn.parentElement.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       applyEvFilter();
@@ -58,9 +132,9 @@
     function applyEvFilter() {
       const q = (document.getElementById('ev-q').value || '').trim().toLowerCase();
       document.querySelectorAll('#ev-list .ev-card').forEach(el => {
-        const okDt = !curDt || el.dataset.dt === curDt;
+        const okBk = !curBk || el.dataset.bk === curBk;
         const okQ = !q || el.dataset.search.includes(q);
-        el.classList.toggle('hidden', !(okDt && okQ));
+        el.classList.toggle('hidden', !(okBk && okQ));
       });
     }
     </script>

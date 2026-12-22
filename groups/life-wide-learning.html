@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>全方位學習活動組｜校本國安教育檢視</title>
+<title>全方位學習活動組｜校本國安教育比對表</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -20,37 +20,111 @@
     <div class="hero-top">
       <div>
         <h1>全方位學習活動組</h1>
-        <div class="hero-sub">行政／功能小組國家安全教育及國民教育落實紀錄</div>
+        <div class="hero-sub">行政／功能小組對照教育局 2025《香港國家安全教育課程框架》四大範疇及五類建議學習活動</div>
       </div>
       <span class="badge badge-done">共 4 筆紀錄</span>
     </div>
     <div class="pill-row">
-      <span class="pill pill-miss">✗ 計劃書</span>
-      <span class="pill pill-ok">✓ 報告／活動紀錄</span>
-      <span class="pill pill-miss">✗ 會議紀錄</span>
+      <span class="pill ">— 教學進度表（0筆）</span>
+      <span class="pill pill-ok">✓ 計劃／報告（4筆）</span>
+      <span class="pill pill-miss">✗ 會議記錄（0筆）</span>
     </div>
   </section>
 
   <section class="panel">
-    <h2>一、主要涵蓋國安及國民教育範疇</h2>
+    <h2>一、教育局 2025 總框架 vs 本組文件比對表（三表切換）</h2>
+    
+    <div class="cmp-bar">
+      <div class="cmp-tabs">
+        <button class="cmp-tab active" data-target="tbl-sow" onclick="switchCmp(this,'tbl-sow')">📘 教學進度表比對表 <span class="tab-cnt">0/9</span></button>
+        <button class="cmp-tab" data-target="tbl-pr" onclick="switchCmp(this,'tbl-pr')">📋 計劃／報告比對表 <span class="tab-cnt">7/9</span></button>
+        <button class="cmp-tab" data-target="tbl-mtg" onclick="switchCmp(this,'tbl-mtg')">🗒️ 會議記錄比對表 <span class="tab-cnt">0/9</span></button>
+      </div>
+      <button class="cmp-all-btn" id="btn-show-all-cmp" onclick="toggleAllCmp()">展開全部三表（會議檢視）</button>
+    </div>
+
+    <div class="cmp-panel" id="tbl-sow">
+      <div class="cmp-header">
+        <h3>📘 教學進度表比對表（教育局 2025 框架 vs 教學進度表）</h3>
+        <span class="cmp-stat">共 0 筆進度表證據｜已對應 0 / 9 項框架內容</span>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead><tr><th style="width:36%">教育局 2025 框架要求</th><th style="width:49%">本科／組「教學進度表」對應紀錄</th><th style="width:15%;text-align:center">比對狀態</th></tr></thead>
+          <tbody><tr><td><div class="fw-tag">學習範疇一</div><div class="fw-title">國家概要</div><div class="fw-desc">國家歷史和民族、國家象徵、中華文化、國家地理、政治體制、國家成就等</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">學習範疇二</div><div class="fw-title">總體國家安全觀</div><div class="fw-desc">「一個總體」、「五大要素」、「五個統籌」、國家安全重點領域、居安思危、創新科技與人類命運共同體</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">學習範疇三</div><div class="fw-title">《憲法》、「一國兩制」、《香港基本法》與國家安全</div><div class="fw-desc">國家和香港特區維護國家安全的憲制責任、《香港國安法》與《維護國家安全條例》、維護國安機構</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">學習範疇四</div><div class="fw-title">法律保障的權利與維護國家安全的義務</div><div class="fw-desc">法治觀念、守法意識、公民責任、愛國愛港、國民身份認同與價值觀教育</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動一</div><div class="fw-title">課堂學習</div><div class="fw-desc">把國家安全教育學習元素與各科目學習內容「有機結合、自然連繫」</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動二</div><div class="fw-title">延伸學習活動</div><div class="fw-desc">早會、國旗下講話、升旗禮、專題研習、展板、工作坊、講座等多元化校本活動</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動三</div><div class="fw-title">比賽活動</div><div class="fw-desc">配合《基本法》頒布紀念日、全民國家安全教育日等舉辦問答、徵文、演講等比賽</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動四</div><div class="fw-title">參觀及考察活動</div><div class="fw-desc">參觀國家安全展覽廳、博物館、抗戰歷史遺址、公署等實地學習</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr><tr><td><div class="fw-tag">建議活動五</div><div class="fw-title">內地交流</div><div class="fw-desc">籌辦內地交流團、姊妹學校交流、紅色資源及大灣區參訪活動</div></td><td><span class="cell-empty">（小組一般不設科本教學進度表）</span></td><td style="text-align:center"><span class="badge badge-neutral">— 不適用／無</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cmp-panel hidden" id="tbl-pr">
+      <div class="cmp-header">
+        <h3>📋 計劃／報告比對表（教育局 2025 框架 vs 周年計劃及報告）</h3>
+        <span class="cmp-stat">計劃 0 筆、報告／顯證 4 筆｜齊備 0 項、單邊 7 項</span>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead><tr><th style="width:30%">教育局 2025 框架要求</th><th style="width:28%">校內「計劃書」對應紀錄</th><th style="width:28%">校內「報告／顯證」對應紀錄</th><th style="width:14%;text-align:center">比對狀態</th></tr></thead>
+          <tbody><tr><td><div class="fw-tag">學習範疇一</div><div class="fw-title">國家概要</div><div class="fw-desc">國家歷史和民族、國家象徵、中華文化、國家地理、政治體制、國家成就等</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 全方位學習活動組周年報告.pdf</strong> <span>(2025-26 · 第 2 頁)</span></div><div class="cell-ref-snip"> 檢視及跟進活動的質素  共安排 14 項全級活動，主題包括 STEAM、西班牙語、<mark>中華文化</mark>、實用急救、精神健康、歌舞比賽、時裝表演等，參與教師均表示活動</div></div><div class="cell-more">＋ 另有 3 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">學習範疇二</div><div class="fw-title">總體國家安全觀</div><div class="fw-desc">「一個總體」、「五大要素」、「五個統籌」、國家安全重點領域、居安思危、創新科技與人類命運共同體</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 全方位學習活動組周年報告.pdf</strong> <span>(2025-26 · 第 2 頁)</span></div><div class="cell-ref-snip"> 檢視及跟進活動的質素  共安排 14 項全級活動，主題包括 STEAM、西班牙語、<mark>中華文化</mark>、實用急救、精神健康、歌舞比賽、時裝表演等，參與教師均表示活動</div></div><div class="cell-more">＋ 另有 2 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">學習範疇三</div><div class="fw-title">《憲法》、「一國兩制」、《香港基本法》與國家安全</div><div class="fw-desc">國家和香港特區維護國家安全的憲制責任、《香港國安法》與《維護國家安全條例》、維護國安機構</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習範疇四</div><div class="fw-title">法律保障的權利與維護國家安全的義務</div><div class="fw-desc">法治觀念、守法意識、公民責任、愛國愛港、國民身份認同與價值觀教育</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 全方位學習活動組周年計劃.pdf</strong> <span>(2025-26 · 第 1 頁)</span></div><div class="cell-ref-snip">同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的<mark>價值觀教育</mark> • 「<mark>價值觀教育</mark>」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」…</div></div><div class="cell-more">＋ 另有 1 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">建議活動一</div><div class="fw-title">課堂學習</div><div class="fw-desc">把國家安全教育學習元素與各科目學習內容「有機結合、自然連繫」</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 全方位學習活動組周年計劃.pdf</strong> <span>(2025-26 · 第 1 頁)</span></div><div class="cell-ref-snip">同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的<mark>價值觀教育</mark> • 「<mark>價值觀教育</mark>」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」…</div></div><div class="cell-more">＋ 另有 1 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">建議活動二</div><div class="fw-title">延伸學習活動</div><div class="fw-desc">早會、國旗下講話、升旗禮、專題研習、展板、工作坊、講座等多元化校本活動</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 全方位學習活動組周年報告.pdf</strong> <span>(2025-26 · 第 2 頁)</span></div><div class="cell-ref-snip"> 檢視及跟進活動的質素  共安排 14 項全級活動，主題包括 STEAM、西班牙語、<mark>中華文化</mark>、實用急救、精神健康、歌舞比賽、時裝表演等，參與教師均表示活動</div></div><div class="cell-more">＋ 另有 3 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">建議活動三</div><div class="fw-title">比賽活動</div><div class="fw-desc">配合《基本法》頒布紀念日、全民國家安全教育日等舉辦問答、徵文、演講等比賽</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 全方位學習活動組周年報告.pdf</strong> <span>(2025-26 · 第 2 頁)</span></div><div class="cell-ref-snip"> 檢視及跟進活動的質素  共安排 14 項全級活動，主題包括 STEAM、西班牙語、<mark>中華文化</mark>、實用急救、精神健康、歌舞比賽、時裝表演等，參與教師均表示活動</div></div><div class="cell-more">＋ 另有 2 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">建議活動四</div><div class="fw-title">參觀及考察活動</div><div class="fw-desc">參觀國家安全展覽廳、博物館、抗戰歷史遺址、公署等實地學習</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">建議活動五</div><div class="fw-title">內地交流</div><div class="fw-desc">籌辦內地交流團、姊妹學校交流、紅色資源及大灣區參訪活動</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 全方位學習活動組周年計劃.pdf</strong> <span>(2025-26 · 第 1 頁)</span></div><div class="cell-ref-snip">同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的<mark>價值觀教育</mark> • 「<mark>價值觀教育</mark>」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」…</div></div><div class="cell-more">＋ 另有 1 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cmp-panel hidden" id="tbl-mtg">
+      <div class="cmp-header">
+        <h3>🗒️ 會議記錄比對表（教育局 2025 框架 vs 科組會議紀錄）</h3>
+        <span class="cmp-stat">共 0 筆會議紀錄證據｜已記載 0 / 9 項框架內容</span>
+      </div>
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead><tr><th style="width:36%">教育局 2025 框架要求</th><th style="width:49%">科組「會議紀錄」對應討論／檢討</th><th style="width:15%;text-align:center">比對狀態</th></tr></thead>
+          <tbody><tr><td><div class="fw-tag">學習範疇一</div><div class="fw-title">國家概要</div><div class="fw-desc">國家歷史和民族、國家象徵、中華文化、國家地理、政治體制、國家成就等</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習範疇二</div><div class="fw-title">總體國家安全觀</div><div class="fw-desc">「一個總體」、「五大要素」、「五個統籌」、國家安全重點領域、居安思危、創新科技與人類命運共同體</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習範疇三</div><div class="fw-title">《憲法》、「一國兩制」、《香港基本法》與國家安全</div><div class="fw-desc">國家和香港特區維護國家安全的憲制責任、《香港國安法》與《維護國家安全條例》、維護國安機構</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習範疇四</div><div class="fw-title">法律保障的權利與維護國家安全的義務</div><div class="fw-desc">法治觀念、守法意識、公民責任、愛國愛港、國民身份認同與價值觀教育</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動一</div><div class="fw-title">課堂學習</div><div class="fw-desc">把國家安全教育學習元素與各科目學習內容「有機結合、自然連繫」</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動二</div><div class="fw-title">延伸學習活動</div><div class="fw-desc">早會、國旗下講話、升旗禮、專題研習、展板、工作坊、講座等多元化校本活動</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動三</div><div class="fw-title">比賽活動</div><div class="fw-desc">配合《基本法》頒布紀念日、全民國家安全教育日等舉辦問答、徵文、演講等比賽</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動四</div><div class="fw-title">參觀及考察活動</div><div class="fw-desc">參觀國家安全展覽廳、博物館、抗戰歷史遺址、公署等實地學習</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">建議活動五</div><div class="fw-title">內地交流</div><div class="fw-desc">籌辦內地交流團、姊妹學校交流、紅色資源及大灣區參訪活動</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script>
+    let showAllCmp = false;
+    function switchCmp(btn, id) {
+      showAllCmp = false;
+      document.getElementById('btn-show-all-cmp').textContent = '展開全部三表（會議檢視）';
+      document.querySelectorAll('.cmp-tab').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.cmp-panel').forEach(p => p.classList.toggle('hidden', p.id !== id));
+    }
+    function toggleAllCmp() {
+      showAllCmp = !showAllCmp;
+      if (showAllCmp) {
+        document.querySelectorAll('.cmp-panel').forEach(p => p.classList.remove('hidden'));
+        document.getElementById('btn-show-all-cmp').textContent = '切回單表分頁檢視';
+      } else {
+        const activeBtn = document.querySelector('.cmp-tab.active') || document.querySelector('.cmp-tab');
+        switchCmp(activeBtn, activeBtn.dataset.target);
+      }
+    }
+    </script>
+    
+  </section>
+
+  <section class="panel">
+    <h2>二、本組主要涉及國安及國民教育範疇</h2>
     <div class="field-grid"><span class="field-chip field-hit">中華文化</span><span class="field-chip field-hit">國民身份認同</span><span class="field-chip field-hit">價值觀教育</span><span class="field-chip field-hit">內地交流</span></div>
   </section>
 
   <section class="panel">
-    <h2>二、本組校內落實證據明細（共 4 筆）</h2>
+    <h2>三、本組全部校內證據明細（共 4 筆）</h2>
     
     <div class="filter-bar">
       <button class="f-btn active" onclick="filterEv(this,'')">全部（4）</button>
-      <button class="f-btn" onclick="filterEv(this,'計劃')">計劃（0）</button>
-      <button class="f-btn" onclick="filterEv(this,'報告')">報告（4）</button>
+      <button class="f-btn" onclick="filterEv(this,'教學進度表')">教學進度表（0）</button>
+      <button class="f-btn" onclick="filterEv(this,'計劃/報告')">計劃／報告（4）</button>
       <button class="f-btn" onclick="filterEv(this,'會議記錄')">會議記錄（0）</button>
       <input class="search-input" type="text" id="ev-q" placeholder="搜尋關鍵字或檔名…" oninput="applyEvFilter()">
     </div>
-    <div class="ev-list" id="ev-list"><div class="ev-card" data-dt="報告" data-search="2025-2026 全方位學習活動組周年報告.pdf  檢視及跟進活動的質素  共安排 14 項全級活動，主題包括 steam、西班牙語、中華文化、實用急救、精神健康、歌舞比賽、時裝表演等，參與教師均表示活動"><div class="ev-head"><span class="pill pill-ok">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 全方位學習活動組周年報告.pdf</span><span class="ev-page">· 第 2 頁</span></div><div class="ev-snippet"> 檢視及跟進活動的質素  共安排 14 項全級活動，主題包括 STEAM、西班牙語、<mark>中華文化</mark>、實用急救、精神健康、歌舞比賽、時裝表演等，參與教師均表示活動</div></div><div class="ev-card" data-dt="報告" data-search="2025-2026 全方位學習活動組周年計劃.pdf 同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的價值觀教育 • 「價值觀教育」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」的價值觀，社會服務團隊能培養學生「孝親」、「仁愛」、「尊重他人」和「同理心」等價值觀，而所有活動過程中的協作能培養學生「尊重他人」。另一方面，本組亦透過領袖培訓項目培育學生「責任感」、「承擔精神」和「守法」的價值觀，例如教導學生會、六社以及各學會主席須成為學校的楷模。 • 「國民身份認同」及國家安全教育方面，本組協助和科組籌辦內地交流活動，讓學生設身處地了解國情和國家的最新發展，增進他們對中華文化的欣賞，另外鼓勵各組積極參與與國家安全相關的活動，從而培養學生的國民身份認同感和對國家安全的重視。 3、實踐全方位學習（包括五種基要學習經歷和高中課程的其他學習經歷） • 本組透過不同課外活動和全校性活動實踐全方位學習，讓學生可以獲取五種基要學習經歷，並且完成高中課程中的其他學習經歷，活動包括但不限於：五種基要學習經歷校本分類活動價值觀教育靈命教育學生團契、基督少年軍、敬拜隊智能發展智能發展菁英慕德創客隊、慕德創客隊、機械人創新科技隊、無人機花式表演隊、中文辯論隊、慕德棋藝隊、粵普朗誦隊、英文辯論隊、藝文社體藝發展體育發展籃球隊、足球隊、男子排球隊、女子排球隊、乒乓球隊、羽毛球隊、獨木舟隊、運動攀登隊體藝發展藝術發展爵士舞班、塗鴉班、校園電視台、合唱團、慕德流行音樂團、攝影隊、電繪班、英語話劇團、戲劇欣賞學會、各樂器班價值觀教育社會服務紅十字會青年團、公益少年團與工作有關的經驗興趣小組日語班、韓語班、德語班、法語班價值觀教育領袖培訓學生會、六社、慕德僕人領袖培育計劃、國情推廣大使五種基要學習經歷全校活動旅行日、境外交流活動"><div class="ev-head"><span class="pill pill-ok">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 全方位學習活動組周年計劃.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的<mark>價值觀教育</mark> • 「<mark>價值觀教育</mark>」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」的價值觀，社會服務團隊能培養學生「孝親」、「仁愛」、「尊重他人」和「同理心」等價值觀，而所有活動過程中的協作能培養學生「尊重他人」。另一方面，本組亦透過領袖培訓項目培育學生「責任感」、「承擔精神」和「守法」的價值觀，例如教導學生會、六社以及各學會主席須成為學校的楷模。 • 「<mark>國民身份認同</mark>」及<mark>國家安全</mark>教育方面，本組協助和科組籌辦內地交流活動，讓學生設身處地了解<mark>國情</mark>和國家的最新發展，增進他們對<mark>中華文化</mark>的欣賞，另外鼓勵各組積極參與與<mark>國家安全</mark>相關的活動，從而培養學生的<mark>國民身份認同</mark>感和對<mark>國家安全</mark>的重視。 3、實踐全方位學習（包括五種基要學習經歷和高中課程的其他學習經歷） • 本組透過不同課外活動和全校性活動實踐全方位學習，讓學生可以獲取五種基要學習經歷，並且完成高中課程中的其他學習經歷，活動包括但不限於：五種基要學習經歷校本分類活動<mark>價值觀教育</mark>靈命教育學生團契、基督少年軍、敬拜隊智能發展智能發展菁英慕德創客隊、慕德創客隊、機械人創新科技隊、無人機花式表演隊、中文辯論隊、慕德棋藝隊、粵普朗誦隊、英文辯論隊、藝文社體藝發展體育發展籃球隊、足球隊、男子排球隊、女子排球隊、乒乓球隊、羽毛球隊、獨木舟隊、運動攀登隊體藝發展藝術發展爵士舞班、塗鴉班、校園電視台、合唱團、慕德流行音樂團、攝影隊、電繪班、英語話劇團、戲劇欣賞學會、各樂器班<mark>價值觀教育</mark>社會服務紅十字會青年團、公益少年團與工作有關的經驗興趣小組日語班、韓語班、德語班、法語班<mark>價值觀教育</mark>領袖培訓學生會、六社、慕德僕人領袖培育計劃、<mark>國情</mark>推廣大使五種基要學習經歷全校活動旅行日、境外交流活動</div></div><div class="ev-card" data-dt="報告" data-search="2025-2026 全方位學習活動組周年計劃.pdf 支援津貼、姊妹學校津貼、中華文化一筆過津貼 • 各交流團檢討問"><div class="ev-head"><span class="pill pill-ok">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 全方位學習活動組周年計劃.pdf</span><span class="ev-page">· 第 3 頁</span></div><div class="ev-snippet">支援津貼、姊妹學校津貼、<mark>中華文化</mark>一筆過津貼 • 各交流團檢討問</div></div><div class="ev-card" data-dt="報告" data-search="2026-2027 全方位學習活動組周年計劃.pdf 同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的價值觀教育 • 「價值觀教育」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」的價值觀，社會服務團隊能培養學生「孝親」、「仁愛」、「尊重他人」和「同理心」等價值觀，而所有活動過程中的協作能培養學生「尊重他人」。另一方面，本組亦透過領袖培訓項目培育學生「責任感」、「承擔精神」和「守法」的價值觀，例如教導學生會、六社以及各學會主席須成為學校的楷模。 • 「國民身份認同」及國家安全教育方面，本組參照教育局「國民教育—活動規劃年曆」及《香港國家安全教育課程框架》（2025），從「知、情、行」三層面策劃校內外活動，協助學生理解並自覺維護國家重點安全領域，並透過學生反思及問卷評估學習成效。 3、實踐全方位學習（包括五種基要學習經歷和高中課程的其他學習經歷） • 本組透過不同課外活動和全校性活動實踐全方位學習，讓學生可以獲取五種基要學習經歷，並且完成高中課程中的其他學習經歷，活動包括但不限於：五種基要學習經歷校本分類活動價值觀教育靈命教育學生團契、基督少年軍、敬拜隊智能發展智能發展 ai影片創作班、無人機花式表演隊、中文辯論隊、慕德棋藝隊、粵普朗誦隊、英文辯論隊、藝文社體藝發展體育發展籃球隊、足球隊、男子排球隊、女子排球隊、乒乓球隊、羽毛球隊、獨木舟隊、運動攀登隊、越野跑隊體藝發展藝術發展爵士舞班、陶藝班、校園電視台、合唱團、慕德流行音樂團、攝影隊、電繪班、英語話劇團、各樂器班價值觀教育社會服務公益少年團、僕人領袖服務團與工作有關的經驗興趣小組日語班、韓語班、德語班、法語班價值觀教育領袖培訓學生會、六社、慕德僕人領袖培育計劃、國情推廣大使五種基要學習經歷全校活動旅行日、境外交流活動"><div class="ev-head"><span class="pill pill-ok">報告</span><span class="pill">2026-27</span><span class="ev-file">2026-2027 全方位學習活動組周年計劃.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的<mark>價值觀教育</mark> • 「<mark>價值觀教育</mark>」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」的價值觀，社會服務團隊能培養學生「孝親」、「仁愛」、「尊重他人」和「同理心」等價值觀，而所有活動過程中的協作能培養學生「尊重他人」。另一方面，本組亦透過領袖培訓項目培育學生「責任感」、「承擔精神」和「守法」的價值觀，例如教導學生會、六社以及各學會主席須成為學校的楷模。 • 「<mark>國民身份認同</mark>」及<mark>國家安全</mark>教育方面，本組參照教育局「國民教育—活動規劃年曆」及《香港<mark>國家安全</mark>教育課程框架》（2025），從「知、情、行」三層面策劃校內外活動，協助學生理解並自覺維護國家重點安全領域，並透過學生反思及問卷評估學習成效。 3、實踐全方位學習（包括五種基要學習經歷和高中課程的其他學習經歷） • 本組透過不同課外活動和全校性活動實踐全方位學習，讓學生可以獲取五種基要學習經歷，並且完成高中課程中的其他學習經歷，活動包括但不限於：五種基要學習經歷校本分類活動<mark>價值觀教育</mark>靈命教育學生團契、基督少年軍、敬拜隊智能發展智能發展 AI影片創作班、無人機花式表演隊、中文辯論隊、慕德棋藝隊、粵普朗誦隊、英文辯論隊、藝文社體藝發展體育發展籃球隊、足球隊、男子排球隊、女子排球隊、乒乓球隊、羽毛球隊、獨木舟隊、運動攀登隊、越野跑隊體藝發展藝術發展爵士舞班、陶藝班、校園電視台、合唱團、慕德流行音樂團、攝影隊、電繪班、英語話劇團、各樂器班<mark>價值觀教育</mark>社會服務公益少年團、僕人領袖服務團與工作有關的經驗興趣小組日語班、韓語班、德語班、法語班<mark>價值觀教育</mark>領袖培訓學生會、六社、慕德僕人領袖培育計劃、<mark>國情</mark>推廣大使五種基要學習經歷全校活動旅行日、境外交流活動</div></div></div>
+    <div class="ev-list" id="ev-list"><div class="ev-card" data-bk="計劃/報告" data-search="2025-2026 全方位學習活動組周年報告.pdf  檢視及跟進活動的質素  共安排 14 項全級活動，主題包括 steam、西班牙語、中華文化、實用急救、精神健康、歌舞比賽、時裝表演等，參與教師均表示活動"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 全方位學習活動組周年報告.pdf</span><span class="ev-page">· 第 2 頁</span></div><div class="ev-snippet"> 檢視及跟進活動的質素  共安排 14 項全級活動，主題包括 STEAM、西班牙語、<mark>中華文化</mark>、實用急救、精神健康、歌舞比賽、時裝表演等，參與教師均表示活動</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2025-2026 全方位學習活動組周年計劃.pdf 同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的價值觀教育 • 「價值觀教育」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」的價值觀，社會服務團隊能培養學生「孝親」、「仁愛」、「尊重他人」和「同理心」等價值觀，而所有活動過程中的協作能培養學生「尊重他人」。另一方面，本組亦透過領袖培訓項目培育學生「責任感」、「承擔精神」和「守法」的價值觀，例如教導學生會、六社以及各學會主席須成為學校的楷模。 • 「國民身份認同」及國家安全教育方面，本組協助和科組籌辦內地交流活動，讓學生設身處地了解國情和國家的最新發展，增進他們對中華文化的欣賞，另外鼓勵各組積極參與與國家安全相關的活動，從而培養學生的國民身份認同感和對國家安全的重視。 3、實踐全方位學習（包括五種基要學習經歷和高中課程的其他學習經歷） • 本組透過不同課外活動和全校性活動實踐全方位學習，讓學生可以獲取五種基要學習經歷，並且完成高中課程中的其他學習經歷，活動包括但不限於：五種基要學習經歷校本分類活動價值觀教育靈命教育學生團契、基督少年軍、敬拜隊智能發展智能發展菁英慕德創客隊、慕德創客隊、機械人創新科技隊、無人機花式表演隊、中文辯論隊、慕德棋藝隊、粵普朗誦隊、英文辯論隊、藝文社體藝發展體育發展籃球隊、足球隊、男子排球隊、女子排球隊、乒乓球隊、羽毛球隊、獨木舟隊、運動攀登隊體藝發展藝術發展爵士舞班、塗鴉班、校園電視台、合唱團、慕德流行音樂團、攝影隊、電繪班、英語話劇團、戲劇欣賞學會、各樂器班價值觀教育社會服務紅十字會青年團、公益少年團與工作有關的經驗興趣小組日語班、韓語班、德語班、法語班價值觀教育領袖培訓學生會、六社、慕德僕人領袖培育計劃、國情推廣大使五種基要學習經歷全校活動旅行日、境外交流活動"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 全方位學習活動組周年計劃.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的<mark>價值觀教育</mark> • 「<mark>價值觀教育</mark>」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」的價值觀，社會服務團隊能培養學生「孝親」、「仁愛」、「尊重他人」和「同理心」等價值觀，而所有活動過程中的協作能培養學生「尊重他人」。另一方面，本組亦透過領袖培訓項目培育學生「責任感」、「承擔精神」和「守法」的價值觀，例如教導學生會、六社以及各學會主席須成為學校的楷模。 • 「<mark>國民身份認同</mark>」及<mark>國家安全</mark>教育方面，本組協助和科組籌辦內地交流活動，讓學生設身處地了解<mark>國情</mark>和國家的最新發展，增進他們對<mark>中華文化</mark>的欣賞，另外鼓勵各組積極參與與<mark>國家安全</mark>相關的活動，從而培養學生的<mark>國民身份認同</mark>感和對<mark>國家安全</mark>的重視。 3、實踐全方位學習（包括五種基要學習經歷和高中課程的其他學習經歷） • 本組透過不同課外活動和全校性活動實踐全方位學習，讓學生可以獲取五種基要學習經歷，並且完成高中課程中的其他學習經歷，活動包括但不限於：五種基要學習經歷校本分類活動<mark>價值觀教育</mark>靈命教育學生團契、基督少年軍、敬拜隊智能發展智能發展菁英慕德創客隊、慕德創客隊、機械人創新科技隊、無人機花式表演隊、中文辯論隊、慕德棋藝隊、粵普朗誦隊、英文辯論隊、藝文社體藝發展體育發展籃球隊、足球隊、男子排球隊、女子排球隊、乒乓球隊、羽毛球隊、獨木舟隊、運動攀登隊體藝發展藝術發展爵士舞班、塗鴉班、校園電視台、合唱團、慕德流行音樂團、攝影隊、電繪班、英語話劇團、戲劇欣賞學會、各樂器班<mark>價值觀教育</mark>社會服務紅十字會青年團、公益少年團與工作有關的經驗興趣小組日語班、韓語班、德語班、法語班<mark>價值觀教育</mark>領袖培訓學生會、六社、慕德僕人領袖培育計劃、<mark>國情</mark>推廣大使五種基要學習經歷全校活動旅行日、境外交流活動</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2025-2026 全方位學習活動組周年計劃.pdf 支援津貼、姊妹學校津貼、中華文化一筆過津貼 • 各交流團檢討問"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 全方位學習活動組周年計劃.pdf</span><span class="ev-page">· 第 3 頁</span></div><div class="ev-snippet">支援津貼、姊妹學校津貼、<mark>中華文化</mark>一筆過津貼 • 各交流團檢討問</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2026-2027 全方位學習活動組周年計劃.pdf 同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的價值觀教育 • 「價值觀教育」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」的價值觀，社會服務團隊能培養學生「孝親」、「仁愛」、「尊重他人」和「同理心」等價值觀，而所有活動過程中的協作能培養學生「尊重他人」。另一方面，本組亦透過領袖培訓項目培育學生「責任感」、「承擔精神」和「守法」的價值觀，例如教導學生會、六社以及各學會主席須成為學校的楷模。 • 「國民身份認同」及國家安全教育方面，本組參照教育局「國民教育—活動規劃年曆」及《香港國家安全教育課程框架》（2025），從「知、情、行」三層面策劃校內外活動，協助學生理解並自覺維護國家重點安全領域，並透過學生反思及問卷評估學習成效。 3、實踐全方位學習（包括五種基要學習經歷和高中課程的其他學習經歷） • 本組透過不同課外活動和全校性活動實踐全方位學習，讓學生可以獲取五種基要學習經歷，並且完成高中課程中的其他學習經歷，活動包括但不限於：五種基要學習經歷校本分類活動價值觀教育靈命教育學生團契、基督少年軍、敬拜隊智能發展智能發展 ai影片創作班、無人機花式表演隊、中文辯論隊、慕德棋藝隊、粵普朗誦隊、英文辯論隊、藝文社體藝發展體育發展籃球隊、足球隊、男子排球隊、女子排球隊、乒乓球隊、羽毛球隊、獨木舟隊、運動攀登隊、越野跑隊體藝發展藝術發展爵士舞班、陶藝班、校園電視台、合唱團、慕德流行音樂團、攝影隊、電繪班、英語話劇團、各樂器班價值觀教育社會服務公益少年團、僕人領袖服務團與工作有關的經驗興趣小組日語班、韓語班、德語班、法語班價值觀教育領袖培訓學生會、六社、慕德僕人領袖培育計劃、國情推廣大使五種基要學習經歷全校活動旅行日、境外交流活動"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2026-27</span><span class="ev-file">2026-2027 全方位學習活動組周年計劃.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">同時亦在活動策劃上，開辦與可持續發展相關的課外活動，或者鼓勵現有課外活動團隊參與更多與可持續發展相關的工作坊或比賽。 2、實踐教育局四個關鍵項目的<mark>價值觀教育</mark> • 「<mark>價值觀教育</mark>」方面，本組透過多元課外活動讓學生培育十二種首要價值觀和態度，例如體育校隊的刻苦訓練有助培養學生—「團結」、「堅毅」和「勤勞」的價值觀，社會服務團隊能培養學生「孝親」、「仁愛」、「尊重他人」和「同理心」等價值觀，而所有活動過程中的協作能培養學生「尊重他人」。另一方面，本組亦透過領袖培訓項目培育學生「責任感」、「承擔精神」和「守法」的價值觀，例如教導學生會、六社以及各學會主席須成為學校的楷模。 • 「<mark>國民身份認同</mark>」及<mark>國家安全</mark>教育方面，本組參照教育局「國民教育—活動規劃年曆」及《香港<mark>國家安全</mark>教育課程框架》（2025），從「知、情、行」三層面策劃校內外活動，協助學生理解並自覺維護國家重點安全領域，並透過學生反思及問卷評估學習成效。 3、實踐全方位學習（包括五種基要學習經歷和高中課程的其他學習經歷） • 本組透過不同課外活動和全校性活動實踐全方位學習，讓學生可以獲取五種基要學習經歷，並且完成高中課程中的其他學習經歷，活動包括但不限於：五種基要學習經歷校本分類活動<mark>價值觀教育</mark>靈命教育學生團契、基督少年軍、敬拜隊智能發展智能發展 AI影片創作班、無人機花式表演隊、中文辯論隊、慕德棋藝隊、粵普朗誦隊、英文辯論隊、藝文社體藝發展體育發展籃球隊、足球隊、男子排球隊、女子排球隊、乒乓球隊、羽毛球隊、獨木舟隊、運動攀登隊、越野跑隊體藝發展藝術發展爵士舞班、陶藝班、校園電視台、合唱團、慕德流行音樂團、攝影隊、電繪班、英語話劇團、各樂器班<mark>價值觀教育</mark>社會服務公益少年團、僕人領袖服務團與工作有關的經驗興趣小組日語班、韓語班、德語班、法語班<mark>價值觀教育</mark>領袖培訓學生會、六社、慕德僕人領袖培育計劃、<mark>國情</mark>推廣大使五種基要學習經歷全校活動旅行日、境外交流活動</div></div></div>
     <script>
-    let curDt = '';
-    function filterEv(btn, dt) {
-      curDt = dt;
+    let curBk = '';
+    function filterEv(btn, bk) {
+      curBk = bk;
       btn.parentElement.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       applyEvFilter();
@@ -58,9 +132,9 @@
     function applyEvFilter() {
       const q = (document.getElementById('ev-q').value || '').trim().toLowerCase();
       document.querySelectorAll('#ev-list .ev-card').forEach(el => {
-        const okDt = !curDt || el.dataset.dt === curDt;
+        const okBk = !curBk || el.dataset.bk === curBk;
         const okQ = !q || el.dataset.search.includes(q);
-        el.classList.toggle('hidden', !(okDt && okQ));
+        el.classList.toggle('hidden', !(okBk && okQ));
       });
     }
     </script>
