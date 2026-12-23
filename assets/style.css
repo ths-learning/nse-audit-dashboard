@@ -536,3 +536,96 @@ tr.row-lv-0   td:first-child { border-left: 4px solid #dc2626; }
   color: #475569;
   line-height: 1.7;
 }
+
+/* === Governance Page === */
+.gov-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.gov-block { margin-bottom: 26px; }
+.gov-block:last-child { margin-bottom: 0; }
+.code-sub { font-size: 0.76rem; color: var(--muted); margin-top: 5px; font-weight: 600; }
+.plan-sub { font-size: 0.83rem; color: #475569; margin-top: 6px; line-height: 1.55; }
+.eval-sub { font-size: 0.79rem; color: #475569; margin-top: 8px; padding-top: 6px; border-top: 1px dashed #e2e8f0; }
+.owner-wrap { display: flex; flex-wrap: wrap; gap: 5px; }
+.owner-chip {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.owner-chip:hover { background: #dbeafe; }
+.owner-chip.static { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
+
+/* Org Chart */
+.org-diagram {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.org-tier { display: flex; justify-content: center; }
+.org-node {
+  max-width: 780px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 14px 18px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(15,23,42,0.06);
+}
+.org-top { background: var(--navy); color: #fff; }
+.org-mid { background: #e0f2fe; color: #0c4a6e; border: 2px solid #0284c7; }
+.org-role { font-size: 1.02rem; font-weight: 800; margin-bottom: 4px; }
+.org-desc { font-size: 0.84rem; opacity: 0.94; line-height: 1.5; }
+.org-arrow { text-align: center; color: #64748b; font-size: 1.1rem; margin: 6px 0; }
+.org-branches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin-top: 4px;
+}
+.org-leaf {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--navy);
+  border-radius: 9px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.org-leaf strong { font-size: 0.9rem; color: var(--navy); }
+.org-leaf span { font-size: 0.81rem; color: #475569; line-height: 1.5; }
+
+/* PDCA 5-Step Flow */
+.pdca-flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+.pdca-step {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--navy-2);
+  border-radius: 10px;
+  padding: 14px 15px;
+  box-shadow: 0 1px 4px rgba(15,23,42,0.04);
+}
+.pdca-num {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.pdca-title { font-size: 0.95rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+.pdca-desc { font-size: 0.83rem; color: #334155; line-height: 1.58; }
