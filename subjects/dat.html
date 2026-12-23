@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>設計與應用科技科｜校本國安教育比對表</title>
+<title>設計與應用科技科｜教育局 2025 框架逐項比對表</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -19,106 +19,108 @@
   <section class="hero">
     <div class="hero-top">
       <div>
-        <h1>設計與應用科技科</h1>
-        <div class="hero-sub">學習領域：科技教育｜對應校內科目：設計與應用科技科｜框架：21_設計與應用科技科國家安全教育課程框架（2025）.pdf（僅中學階段）</div>
+        <h1>設計與應用科技科 — 國家安全教育落實檢核</h1>
+        <div class="hero-sub">
+          ① <strong>教學進度表</strong>：以《21_設計與應用科技科國家安全教育課程框架（2025）.pdf》中學階段 5 項學習重點為本，逐項評核一致程度；
+          ② <strong>計劃／報告</strong> 與 ③ <strong>會議紀錄</strong>：以學校文件為本，檢核各份文件是否涵蓋國安教育並對應《01_香港國家安全教育課程框架（2025）》相關學習元素。（均不比對建議活動及小學內容）
+        </div>
       </div>
-      <span class="badge badge-gap">待補強／缺漏</span>
+      <span class="badge align-0">校內暫無本科檔案</span>
     </div>
     <div class="pill-row">
-      <span class="pill ">重點領域覆蓋：0/1（0%）</span>
-      <span class="pill pill-miss">✗ 教學進度表（0筆）</span>
-      <span class="pill pill-miss">✗ 計劃／報告（0筆）</span>
-      <span class="pill pill-miss">✗ 會議記錄（0筆）</span>
+      <span class="pill pill-miss">進度表（0 份）：完全一致 0 · 75% 0 · 50% 0 · 25% 0 · 0% 5</span>
+      <span class="pill pill-miss">計劃／報告：0 / 0 份有相關內容</span>
+      <span class="pill pill-miss">會議紀錄：0 / 0 份有相關內容</span>
     </div>
-    <div class="callout danger">
-      <strong>檢視結論與補強建議：</strong>校內文件暫無本科紀錄。如本校未開設「設計與應用科技科」，可標註為不適用，或由電腦科技與生活教育科／STEAM教育發展組滲透工程與科技安全元素。
-    </div>
+    
   </section>
 
   <section class="panel">
-    <h2>一、教育局 2025 中學框架 vs 本科文件比對表（三表切換｜完整句子引用）</h2>
-    
     <div class="cmp-bar">
       <div class="cmp-tabs">
-        <button class="cmp-tab active" data-target="tbl-sow" onclick="switchCmp(this,'tbl-sow')">📘 教學進度表比對表 <span class="tab-cnt">0/11</span></button>
-        <button class="cmp-tab" data-target="tbl-pr" onclick="switchCmp(this,'tbl-pr')">📋 計劃／報告比對表 <span class="tab-cnt">0/11</span></button>
-        <button class="cmp-tab" data-target="tbl-mtg" onclick="switchCmp(this,'tbl-mtg')">🗒️ 會議記錄比對表 <span class="tab-cnt">0/11</span></button>
+        <button class="cmp-tab active" data-target="tbl-sow" onclick="switchCmp(this,'tbl-sow')">📘 教學進度表比對表（5 項學習重點）</button>
+        <button class="cmp-tab" data-target="tbl-pr" onclick="switchCmp(this,'tbl-pr')">📋 計劃／報告檢核表（0 份文件）</button>
+        <button class="cmp-tab" data-target="tbl-mtg" onclick="switchCmp(this,'tbl-mtg')">🗒️ 會議紀錄檢核表（0 份文件）</button>
       </div>
       <button class="cmp-all-btn" id="btn-show-all-cmp" onclick="toggleAllCmp()">展開全部三表（會議檢視）</button>
     </div>
 
     <div class="cmp-panel" id="tbl-sow">
       <div class="cmp-header">
-        <h3>📘 教學進度表比對表（教育局 2025 中學框架 vs 教學進度表）</h3>
-        <span class="cmp-stat">共 0 筆進度表證據｜已對應 0 / 11 項框架內容</span>
+        <h3>📘 一、教學進度表比對表（以《21_設計與應用科技科國家安全教育課程框架（2025）.pdf》中學階段 5 項學習重點為本）</h3>
+        <span class="cmp-stat">對照本科 2025-26 及 2026-27 共 0 份教學進度表</span>
+      </div>
+      <div class="filter-bar">
+        <button type="button" class="f-btn active" onclick="filterLevel('tbl-sow','all',this)">全部（5）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','100',this)">完全一致 100%（0）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','75',this)">75% 一致（0）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','50',this)">50% 一致（0）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','25',this)">25% 一致（0）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','0',this)">完全沒有 0%（5）</button>
       </div>
       <div class="table-wrap">
         <table class="cmp-table">
-          <thead><tr><th style="width:35%">教育局 2025 框架要求（中學）</th><th style="width:50%">本科／組「教學進度表」對應完整句子</th><th style="width:15%;text-align:center">比對狀態</th></tr></thead>
-          <tbody><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">科技安全</div><div class="fw-desc">教育局 2025《設計與應用科技科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 1</div><div class="fw-title">科技教育學習領域 – 設計與應用科技科</div><div class="fw-desc">科技教育學習領域 – 設計與應用科技科</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 2</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）學習範疇二：科技原理 –生產…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）學習範疇二：科技原理 –生產程序</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 3</div><div class="fw-title">• 工具、設備及機械學習範疇三：價值與影響 – 科技與設計的價值</div><div class="fw-desc">• 工具、設備及機械學習範疇三：價值與影響 – 科技與設計的價值</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 4</div><div class="fw-title">• 設計師和工程師在社會的角色轉變</div><div class="fw-desc">• 設計師和工程師在社會的角色轉變</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 5</div><div class="fw-title">• 執行合適的製作程序➢ 學生應懂得選擇及使用適當的工具和設備於材料加工…</div><div class="fw-desc">• 執行合適的製作程序➢ 學生應懂得選擇及使用適當的工具和設備於材料加工，並理解各種生產程序的安全措施，從小培養以合適合規方式進行科技相關工作，以謹慎和負責任的態度處理及解決問題，提升他們的科技安全意識，按照法律恰當地運用科技為社會創造出更多具價值的產品，對國家科技和設計發展作出貢獻</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 6</div><div class="fw-title">• 指出設計的影響和價值➢ 學生應明白作為一個設計者的社會責任，並能從個…</div><div class="fw-desc">• 指出設計的影響和價值➢ 學生應明白作為一個設計者的社會責任，並能從個人、群體及國家整體觀點出發，考慮設計所帶來的潛在影響，了解設計的價值可包括提升國家的原始創新能力，避免國家的科技發展受制於人</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 7</div><div class="fw-title">• 了解知識產權的價值➢ 學生應了解保障科技和設計的法律原則（例如版權、…</div><div class="fw-desc">• 了解知識產權的價值➢ 學生應了解保障科技和設計的法律原則（例如版權、專利權、商標權、集成電路的布圖設計權），</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 8</div><div class="fw-title">• 4.8 進一步認識國家在發展過程中面對的挑戰和機遇，從而增強憂患意識…</div><div class="fw-desc">• 4.8 進一步認識國家在發展過程中面對的挑戰和機遇，從而增強憂患意識，做到居安思危</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 9</div><div class="fw-title">• 相關的國家安全重點領域：科技安全科技教育學習領域 – 設計與應用科技…</div><div class="fw-desc">• 相關的國家安全重點領域：科技安全科技教育學習領域 – 設計與應用科技科</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 10</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）掌握如何有效保障科技和設計以…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）掌握如何有效保障科技和設計以推動其發展與創新，維護國家的科技發展成果，避免國家的科技發展受制於人</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr></tbody>
+          <thead><tr><th style="width:34%">本科 2025 框架學習重點原文</th><th style="width:50%">學校教學進度表完整句子引用與判定理據</th><th style="width:16%;text-align:center">一致程度</th></tr></thead>
+          <tbody><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 1 · 第四學習階段（高中） · 國家安全</div><div class="fw-title">學習重點 1</div><div class="fw-desc">學習範疇二：科技原理 – • 執行合適的製作程序</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>校內暫無本科教學進度表檔案，未能對應此項課程學習重點。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 2 · 第四學習階段（高中） · 科技安全</div><div class="fw-title">生產程序</div><div class="fw-desc">學生應懂得選擇及使用適當的工具和設備於材料加工，並理解各種生產程序的安全措施，從小培養以合適合規方式進行科技相關工作，以謹慎和負責任的態度處理及解決問題，提升他們的科技安全意識，按照法律恰當地運用科技為社會創造出更多具價值的產品，對國家科技和設計發展作出貢獻</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>校內暫無本科教學進度表檔案，未能對應此項課程學習重點。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 3 · 第四學習階段（高中） · 國家安全</div><div class="fw-title">會的角色轉變</div><div class="fw-desc">學生應明白作為一個設計者的社會責任，並能從個人、群體及國家整體觀點出發，考慮設計所帶來的潛在影響，了解設計的價值可包括提升國家的原始創新能力，避免國家的科技發展受制於人</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>校內暫無本科教學進度表檔案，未能對應此項課程學習重點。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 4 · 第四學習階段（高中） · 國家安全</div><div class="fw-title">會的角色轉變</div><div class="fw-desc">學生應了解保障科技和設計的法律原則（例如版權、專利權、商標權、集成電路的布圖設計權），</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>校內暫無本科教學進度表檔案，未能對應此項課程學習重點。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 5 · 第四學習階段（高中） · 國家安全</div><div class="fw-title">會的角色轉變</div><div class="fw-desc">掌握如何有效保障科技和設計以推動其發展與創新，維護國家的科技發展成果，避免國家的科技發展受制於人</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>校內暫無本科教學進度表檔案，未能對應此項課程學習重點。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr></tbody>
         </table>
       </div>
     </div>
 
     <div class="cmp-panel hidden" id="tbl-pr">
       <div class="cmp-header">
-        <h3>📋 計劃／報告比對表（教育局 2025 中學框架 vs 周年計劃及報告）</h3>
-        <span class="cmp-stat">計劃 0 筆、報告／顯證 0 筆｜齊備 0 項、單邊 0 項</span>
+        <h3>📋 二、計劃／報告檢核表（以學校文件為本，對應《01_香港國家安全教育課程框架（2025）》）</h3>
+        <span class="cmp-stat">共檢核 0 份文件：0 份有涵蓋國安教育內容</span>
       </div>
       <div class="table-wrap">
         <table class="cmp-table">
-          <thead><tr><th style="width:28%">教育局 2025 框架要求（中學）</th><th style="width:29%">校內「計劃書」對應完整句子</th><th style="width:29%">校內「報告／顯證」對應完整句子</th><th style="width:14%;text-align:center">比對狀態</th></tr></thead>
-          <tbody><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">科技安全</div><div class="fw-desc">教育局 2025《設計與應用科技科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 1</div><div class="fw-title">科技教育學習領域 – 設計與應用科技科</div><div class="fw-desc">科技教育學習領域 – 設計與應用科技科</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 2</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）學習範疇二：科技原理 –生產…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）學習範疇二：科技原理 –生產程序</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 3</div><div class="fw-title">• 工具、設備及機械學習範疇三：價值與影響 – 科技與設計的價值</div><div class="fw-desc">• 工具、設備及機械學習範疇三：價值與影響 – 科技與設計的價值</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 4</div><div class="fw-title">• 設計師和工程師在社會的角色轉變</div><div class="fw-desc">• 設計師和工程師在社會的角色轉變</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 5</div><div class="fw-title">• 執行合適的製作程序➢ 學生應懂得選擇及使用適當的工具和設備於材料加工…</div><div class="fw-desc">• 執行合適的製作程序➢ 學生應懂得選擇及使用適當的工具和設備於材料加工，並理解各種生產程序的安全措施，從小培養以合適合規方式進行科技相關工作，以謹慎和負責任的態度處理及解決問題，提升他們的科技安全意識，按照法律恰當地運用科技為社會創造出更多具價值的產品，對國家科技和設計發展作出貢獻</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 6</div><div class="fw-title">• 指出設計的影響和價值➢ 學生應明白作為一個設計者的社會責任，並能從個…</div><div class="fw-desc">• 指出設計的影響和價值➢ 學生應明白作為一個設計者的社會責任，並能從個人、群體及國家整體觀點出發，考慮設計所帶來的潛在影響，了解設計的價值可包括提升國家的原始創新能力，避免國家的科技發展受制於人</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 7</div><div class="fw-title">• 了解知識產權的價值➢ 學生應了解保障科技和設計的法律原則（例如版權、…</div><div class="fw-desc">• 了解知識產權的價值➢ 學生應了解保障科技和設計的法律原則（例如版權、專利權、商標權、集成電路的布圖設計權），</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 8</div><div class="fw-title">• 4.8 進一步認識國家在發展過程中面對的挑戰和機遇，從而增強憂患意識…</div><div class="fw-desc">• 4.8 進一步認識國家在發展過程中面對的挑戰和機遇，從而增強憂患意識，做到居安思危</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 9</div><div class="fw-title">• 相關的國家安全重點領域：科技安全科技教育學習領域 – 設計與應用科技…</div><div class="fw-desc">• 相關的國家安全重點領域：科技安全科技教育學習領域 – 設計與應用科技科</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 10</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）掌握如何有效保障科技和設計以…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）掌握如何有效保障科技和設計以推動其發展與創新，維護國家的科技發展成果，避免國家的科技發展受制於人</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr></tbody>
+          <thead><tr><th style="width:22%">學校文件與檢核結果</th><th style="width:43%">校內文件相關例證（完整句子）</th><th style="width:35%">對應《01 總框架（2025）》相關內容</th></tr></thead>
+          <tbody><tr><td colspan="3"><div class="empty-msg">校內「02 周年計劃及周年報告」及「06 學生課業顯證」資料夾暫無本科檔案。</div></td></tr></tbody>
         </table>
       </div>
     </div>
 
     <div class="cmp-panel hidden" id="tbl-mtg">
       <div class="cmp-header">
-        <h3>🗒️ 會議記錄比對表（教育局 2025 中學框架 vs 科組會議紀錄）</h3>
-        <span class="cmp-stat">共 0 筆會議紀錄證據｜已記載 0 / 11 項框架內容</span>
+        <h3>🗒️ 三、會議紀錄檢核表（以學校文件為本，對應《01_香港國家安全教育課程框架（2025）》）</h3>
+        <span class="cmp-stat">共檢核 0 份會議紀錄：0 份有涵蓋國安教育討論與檢討</span>
       </div>
       <div class="table-wrap">
         <table class="cmp-table">
-          <thead><tr><th style="width:35%">教育局 2025 框架要求（中學）</th><th style="width:50%">科組「會議紀錄」對應完整句子</th><th style="width:15%;text-align:center">比對狀態</th></tr></thead>
-          <tbody><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">科技安全</div><div class="fw-desc">教育局 2025《設計與應用科技科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 1</div><div class="fw-title">科技教育學習領域 – 設計與應用科技科</div><div class="fw-desc">科技教育學習領域 – 設計與應用科技科</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 2</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）學習範疇二：科技原理 –生產…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）學習範疇二：科技原理 –生產程序</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 3</div><div class="fw-title">• 工具、設備及機械學習範疇三：價值與影響 – 科技與設計的價值</div><div class="fw-desc">• 工具、設備及機械學習範疇三：價值與影響 – 科技與設計的價值</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 4</div><div class="fw-title">• 設計師和工程師在社會的角色轉變</div><div class="fw-desc">• 設計師和工程師在社會的角色轉變</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 5</div><div class="fw-title">• 執行合適的製作程序➢ 學生應懂得選擇及使用適當的工具和設備於材料加工…</div><div class="fw-desc">• 執行合適的製作程序➢ 學生應懂得選擇及使用適當的工具和設備於材料加工，並理解各種生產程序的安全措施，從小培養以合適合規方式進行科技相關工作，以謹慎和負責任的態度處理及解決問題，提升他們的科技安全意識，按照法律恰當地運用科技為社會創造出更多具價值的產品，對國家科技和設計發展作出貢獻</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 6</div><div class="fw-title">• 指出設計的影響和價值➢ 學生應明白作為一個設計者的社會責任，並能從個…</div><div class="fw-desc">• 指出設計的影響和價值➢ 學生應明白作為一個設計者的社會責任，並能從個人、群體及國家整體觀點出發，考慮設計所帶來的潛在影響，了解設計的價值可包括提升國家的原始創新能力，避免國家的科技發展受制於人</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 7</div><div class="fw-title">• 了解知識產權的價值➢ 學生應了解保障科技和設計的法律原則（例如版權、…</div><div class="fw-desc">• 了解知識產權的價值➢ 學生應了解保障科技和設計的法律原則（例如版權、專利權、商標權、集成電路的布圖設計權），</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 8</div><div class="fw-title">• 4.8 進一步認識國家在發展過程中面對的挑戰和機遇，從而增強憂患意識…</div><div class="fw-desc">• 4.8 進一步認識國家在發展過程中面對的挑戰和機遇，從而增強憂患意識，做到居安思危</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 9</div><div class="fw-title">• 相關的國家安全重點領域：科技安全科技教育學習領域 – 設計與應用科技…</div><div class="fw-desc">• 相關的國家安全重點領域：科技安全科技教育學習領域 – 設計與應用科技科</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 10</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）掌握如何有效保障科技和設計以…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）掌握如何有效保障科技和設計以推動其發展與創新，維護國家的科技發展成果，避免國家的科技發展受制於人</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr></tbody>
+          <thead><tr><th style="width:22%">學校會議紀錄與檢核結果</th><th style="width:43%">會議紀錄相關例證（完整句子）</th><th style="width:35%">對應《01 總框架（2025）》相關內容</th></tr></thead>
+          <tbody><tr><td colspan="3"><div class="empty-msg">校內「05 各科組會議紀錄」資料夾暫無本科會議紀錄檔案。</div></td></tr></tbody>
         </table>
       </div>
     </div>
-
-    <script>
-    let showAllCmp = false;
-    function switchCmp(btn, id) {
-      showAllCmp = false;
-      document.getElementById('btn-show-all-cmp').textContent = '展開全部三表（會議檢視）';
-      document.querySelectorAll('.cmp-tab').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('.cmp-panel').forEach(p => p.classList.toggle('hidden', p.id !== id));
-    }
-    function toggleAllCmp() {
-      showAllCmp = !showAllCmp;
-      if (showAllCmp) {
-        document.querySelectorAll('.cmp-panel').forEach(p => p.classList.remove('hidden'));
-        document.getElementById('btn-show-all-cmp').textContent = '切回單表分頁檢視';
-      } else {
-        const activeBtn = document.querySelector('.cmp-tab.active') || document.querySelector('.cmp-tab');
-        switchCmp(activeBtn, activeBtn.dataset.target);
-      }
-    }
-    </script>
-    
-  </section>
-
-  <section class="panel">
-    <h2>二、教育局重點領域覆蓋一覽與中學建議活動</h2>
-    <div class="field-grid"><span class="field-chip field-miss">⚠️ 科技安全</span></div>
-    <details class="act-box"><summary>展開教育局 2025 中學建議學與教活動舉隅（1 項）</summary><div class="act-list"><div class="act-item">（舉隅）（高中）以下僅屬舉隅，教師可因應校情及科本特色設計適合的活動，以推展國家安全教育。 課堂學習• 課堂練習 - 【工場工作風險評估】- 培養學生的安全意識在工場實踐學習活動中，學生應注意在使用不同工具和設備時，所存在的各種風險，並採取相應的預防措施以把風險減至最低。學生應懂得選擇及使用適當的工具和設備於材料加工，並理解各種生產程序的安全措施，以謹慎和負責任的態度處理及解決問題，提升他們的科技安全意識，按照規定恰當地運用科技。教師可安排學生分組對學校工場內不同的機器、設備和施工程序進行風險評估。</div></div></details>
-  </section>
-
-  <section class="panel">
-    <h2>三、本科全部校內證據明細（共 0 筆）</h2>
-    <div class="empty-msg">校內教學進度表、計劃、報告及會議紀錄中暫未檢索到相關國家安全教育段落。</div>
   </section>
 </main>
+
+<script>
+let showAllCmp = false;
+function switchCmp(btn, id) {
+  showAllCmp = false;
+  document.getElementById('btn-show-all-cmp').textContent = '展開全部三表（會議檢視）';
+  document.querySelectorAll('.cmp-tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.cmp-panel').forEach(p => p.classList.toggle('hidden', p.id !== id));
+}
+function toggleAllCmp() {
+  showAllCmp = !showAllCmp;
+  if (showAllCmp) {
+    document.querySelectorAll('.cmp-panel').forEach(p => p.classList.remove('hidden'));
+    document.getElementById('btn-show-all-cmp').textContent = '切回單表分頁檢視';
+  } else {
+    const activeBtn = document.querySelector('.cmp-tab.active') || document.querySelector('.cmp-tab');
+    switchCmp(activeBtn, activeBtn.dataset.target);
+  }
+}
+function filterLevel(panelId, lv, btn) {
+  const panel = document.getElementById(panelId);
+  panel.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  panel.querySelectorAll('tr.data-row').forEach(tr => {
+    tr.classList.toggle('hidden', lv !== 'all' && tr.dataset.lv !== lv);
+  });
+}
+</script>
 </body>
 </html>

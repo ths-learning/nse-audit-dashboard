@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>企業會計與財務概論科｜校本國安教育比對表</title>
+<title>企業會計與財務概論科｜教育局 2025 框架逐項比對表</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -19,132 +19,108 @@
   <section class="hero">
     <div class="hero-top">
       <div>
-        <h1>企業會計與財務概論科</h1>
-        <div class="hero-sub">學習領域：科技教育｜對應校內科目：企業、會計與財務概論科｜框架：20_企業會計與財務概論科國家安全教育課程框架（2025）.pdf（僅中學階段）</div>
+        <h1>企業會計與財務概論科 — 國家安全教育落實檢核</h1>
+        <div class="hero-sub">
+          ① <strong>教學進度表</strong>：以《20_企業會計與財務概論科國家安全教育課程框架（2025）.pdf》中學階段 5 項學習重點為本，逐項評核一致程度；
+          ② <strong>計劃／報告</strong> 與 ③ <strong>會議紀錄</strong>：以學校文件為本，檢核各份文件是否涵蓋國安教育並對應《01_香港國家安全教育課程框架（2025）》相關學習元素。（均不比對建議活動及小學內容）
+        </div>
       </div>
-      <span class="badge badge-done">已落實</span>
+      <span class="badge align-100">已落實（進度表 1/5 項對應）</span>
     </div>
     <div class="pill-row">
-      <span class="pill ">重點領域覆蓋：1/2（50%）</span>
-      <span class="pill pill-ok">✓ 教學進度表（2筆）</span>
-      <span class="pill pill-ok">✓ 計劃／報告（8筆）</span>
-      <span class="pill pill-miss">✗ 會議記錄（0筆）</span>
+      <span class="pill pill-ok">進度表（8 份）：完全一致 0 · 75% 0 · 50% 1 · 25% 0 · 0% 4</span>
+      <span class="pill pill-ok">計劃／報告：3 / 6 份有相關內容</span>
+      <span class="pill pill-ok">會議紀錄：4 / 4 份有相關內容</span>
     </div>
-    <div class="callout ok">
-      <strong>檢視結論與補強建議：</strong>會議紀錄比對表暫缺國安檢討記載，建議於科務會議加入常規檢討議程；可進一步補充框架重點領域：金融安全。
-    </div>
+    
   </section>
 
   <section class="panel">
-    <h2>一、教育局 2025 中學框架 vs 本科文件比對表（三表切換｜完整句子引用）</h2>
-    
     <div class="cmp-bar">
       <div class="cmp-tabs">
-        <button class="cmp-tab active" data-target="tbl-sow" onclick="switchCmp(this,'tbl-sow')">📘 教學進度表比對表 <span class="tab-cnt">0/11</span></button>
-        <button class="cmp-tab" data-target="tbl-pr" onclick="switchCmp(this,'tbl-pr')">📋 計劃／報告比對表 <span class="tab-cnt">6/11</span></button>
-        <button class="cmp-tab" data-target="tbl-mtg" onclick="switchCmp(this,'tbl-mtg')">🗒️ 會議記錄比對表 <span class="tab-cnt">0/11</span></button>
+        <button class="cmp-tab active" data-target="tbl-sow" onclick="switchCmp(this,'tbl-sow')">📘 教學進度表比對表（5 項學習重點）</button>
+        <button class="cmp-tab" data-target="tbl-pr" onclick="switchCmp(this,'tbl-pr')">📋 計劃／報告檢核表（6 份文件）</button>
+        <button class="cmp-tab" data-target="tbl-mtg" onclick="switchCmp(this,'tbl-mtg')">🗒️ 會議紀錄檢核表（4 份文件）</button>
       </div>
       <button class="cmp-all-btn" id="btn-show-all-cmp" onclick="toggleAllCmp()">展開全部三表（會議檢視）</button>
     </div>
 
     <div class="cmp-panel" id="tbl-sow">
       <div class="cmp-header">
-        <h3>📘 教學進度表比對表（教育局 2025 中學框架 vs 教學進度表）</h3>
-        <span class="cmp-stat">共 2 筆進度表證據｜已對應 0 / 11 項框架內容</span>
+        <h3>📘 一、教學進度表比對表（以《20_企業會計與財務概論科國家安全教育課程框架（2025）.pdf》中學階段 5 項學習重點為本）</h3>
+        <span class="cmp-stat">對照本科 2025-26 及 2026-27 共 8 份教學進度表</span>
+      </div>
+      <div class="filter-bar">
+        <button type="button" class="f-btn active" onclick="filterLevel('tbl-sow','all',this)">全部（5）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','100',this)">完全一致 100%（0）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','75',this)">75% 一致（0）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','50',this)">50% 一致（1）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','25',this)">25% 一致（0）</button>
+        <button type="button" class="f-btn" onclick="filterLevel('tbl-sow','0',this)">完全沒有 0%（4）</button>
       </div>
       <div class="table-wrap">
         <table class="cmp-table">
-          <thead><tr><th style="width:35%">教育局 2025 框架要求（中學）</th><th style="width:50%">本科／組「教學進度表」對應完整句子</th><th style="width:15%;text-align:center">比對狀態</th></tr></thead>
-          <tbody><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">經濟安全</div><div class="fw-desc">教育局 2025《企業會計與財務概論科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">金融安全</div><div class="fw-desc">教育局 2025《企業會計與財務概論科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 1</div><div class="fw-title">科技教育學習領域 – 企業、會計與財務概論科</div><div class="fw-desc">科技教育學習領域 – 企業、會計與財務概論科</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 2</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）1(a) 營商環境香港的營商…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）1(a) 營商環境香港的營商環境</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 3</div><div class="fw-title">• 分析香港的經濟發展近況及特徵➢ 在教授「香港的營商環境」課題時，藉《…</div><div class="fw-desc">• 分析香港的經濟發展近況及特徵➢ 在教授「香港的營商環境」課題時，藉《內地與香港關於建立更緊密經貿關係的安排》，帶出內地與香港之間存在十分密切的經貿關係。隨着香港融入國家發展大局，參與國家「一帶一路」建設，有助促進香港與沿綫跨越亞、歐、非三大洲不同地區的國家或經濟體，在經濟和社會等領域上的發展與合作➢ 透過學習以上課題，學生了解特區政府在維護經濟安全及金融安全中扮演的角色，明白內地與香港的經濟發展唇齒相依，不可分割，從而了解維護經濟安全及金融安全的重要性，以達致兩地共同推進發展、互惠互利的目標</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 4</div><div class="fw-title">• 評估經濟、科技、文化、自然地理、社會、政治和法律等因素如何影響商業決…</div><div class="fw-desc">• 評估經濟、科技、文化、自然地理、社會、政治和法律等因素如何影響商業決定</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 5</div><div class="fw-title">• 4.10 認識國家參與國際事務時（例如：「一帶一路」倡議、反恐、應對…</div><div class="fw-desc">• 4.10 認識國家參與國際事務時（例如：「一帶一路」倡議、反恐、應對氣候變化、應對傳染病、協助人道救援）所面對的挑戰與機遇，知道構建人類命運共同體的理念和意義，為國家對世界作出的貢獻感到自豪</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 6</div><div class="fw-title">• 相關的國家安全重點領域：金融安全、經濟安全科技教育學習領域 – 企業…</div><div class="fw-desc">• 相關的國家安全重點領域：金融安全、經濟安全科技教育學習領域 – 企業、會計與財務概論科</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 7</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）➢ 在教授影響商業決定的經濟…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）➢ 在教授影響商業決定的經濟因素時，讓學生明白建立健全穩定金融體系是經濟平穩健康發展的主要基礎，對融資、貿易及貿易輔助服務的發展均十分重要。透過了解及分析世界和本地發生的種種商業議題，及其如何影響營商環境以至商業活動、融資情況，從而明白一個國家或地區在經濟及金融方面的發展，會直接影響商業以至整體經濟的可持續性，故此，國家的經濟和金融安全是香港經濟長期穩定發展的前提➢ 透過學習以上課題，讓學生了解香港作為國際金融中心、以及全球最大和最重要的離岸人民幣業務中心，憑藉與內地以至全球各地的緊密連繫，經濟才得以持續發展，從而明白特區政府應致力維持內地與香港的經濟及金融穩定；</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 8</div><div class="fw-title">同時以商界及社會責任的角度理解、明辨思考及評估以上</div><div class="fw-desc">同時以商界及社會責任的角度理解、明辨思考及評估以上</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 9</div><div class="fw-title">課題內容，使學生自覺履行公民及國民責任，為維護經濟安全及金融安全作出貢獻</div><div class="fw-desc">課題內容，使學生自覺履行公民及國民責任，為維護經濟安全及金融安全作出貢獻</div></td><td><span class="cell-empty">（教學進度表未見對應紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 未見紀錄</span></td></tr></tbody>
+          <thead><tr><th style="width:34%">本科 2025 框架學習重點原文</th><th style="width:50%">學校教學進度表完整句子引用與判定理據</th><th style="width:16%;text-align:center">一致程度</th></tr></thead>
+          <tbody><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 1 · 第四學習階段（高中） · 國家安全</div><div class="fw-title">香港的營商環境</div><div class="fw-desc">在教授「香港的營商環境」課題時，藉《內地與香港關於建立更緊密經貿關係的安排》，帶出內地與香港之間存在十分密切的經貿關係。隨着香港融入國家發展大局，參與國家「一帶一路」建設，有助促進香港與沿綫跨越亞、歐、非三大洲不同地區的國家或經濟體，在經濟和社會等領域上的發展與合作</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>本科教學進度表未見涵蓋「香港的營商環境」相關之核心課題與「國家安全」學習元素。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 2 · 第四學習階段（高中） · 經濟安全</div><div class="fw-title">香港的營商環境</div><div class="fw-desc">透過學習以上課題，學生了解特區政府在維護經濟安全及金融安全中扮演的角色，明白內地與香港的經濟發展唇齒相依，不可分割，從而了解維護經濟安全及金融安全的重要性，以達致兩地共同推進發展、互惠互利的目標</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>本科教學進度表未見涵蓋「香港的營商環境」相關之核心課題與「經濟安全」學習元素。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr><tr class="data-row row-lv-50" data-lv="50"><td><div class="fw-tag">學習重點 3 · 第四學習階段（高中） · 國家安全</div><div class="fw-title">香港的營商環境</div><div class="fw-desc">評估經濟、科技、文化、自然地理、社會、政治和法律等因素如何影響商業決定</div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-26 BAFS Proposed Teaching Schedule_F3.pdf（第 2 頁）</strong></div><div class="cell-ref-snip">Hong Kong’s Business Environment</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>2026-27 BAFS Proposed Teaching Schedule_F3.pdf（第 2 頁）</strong></div><div class="cell-ref-snip">Hong Kong’s Business Environment</div></div><div class="rationale"><strong>判定理據：</strong>進度表局部觸及此項概念（environment、business environment、business），但覆蓋面向約僅一半，建議補充對應教育局框架之具體學習重點。</div></td><td style="text-align:center"><span class="badge align-50">50% 一致</span></td></tr><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 4 · 第四學習階段（高中） · 金融安全</div><div class="fw-title">香港的營商環境</div><div class="fw-desc">在教授影響商業決定的經濟因素時，讓學生明白建立健全穩定金融體系是經濟平穩健康發展的主要基礎，對融資、貿易及貿易輔助服務的發展均十分重要。透過了解及分析世界和本地發生的種種商業議題，及其如何影響營商環境以至商業活動、融資情況，從而明白一個國家或地區在經濟及金融方面的發展，會直接影響商業以至整體經濟的可持續性，故此，國家的經濟和金融安全是香港經濟長期穩定發展的前提</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>本科教學進度表未見涵蓋「香港的營商環境」相關之核心課題與「金融安全」學習元素。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr><tr class="data-row row-lv-0" data-lv="0"><td><div class="fw-tag">學習重點 5 · 第四學習階段（高中） · 經濟安全、金融安全</div><div class="fw-title">香港的營商環境</div><div class="fw-desc">透過學習以上課題，讓學生了解香港作為國際金融中心、以及全球最大和最重要的離岸人民幣業務中心，憑藉與內地以至全球各地的緊密連繫，經濟才得以持續發展，從而明白特區政府應致力維持內地與香港的經濟及金融穩定；同時以商界及社會責任的角度理解、明辨思考及評估以上課題內容，使學生自覺履行公民及國民責任，為維護經濟安全及金融安全作出貢獻</div></td><td><span class="cell-empty">（教學進度表未見對應內容）</span><div class="rationale"><strong>判定理據：</strong>本科教學進度表未見涵蓋「香港的營商環境」相關之核心課題與「經濟安全、金融安全」學習元素。</div></td><td style="text-align:center"><span class="badge align-0">完全沒有相關內容（0%）</span></td></tr></tbody>
         </table>
       </div>
     </div>
 
     <div class="cmp-panel hidden" id="tbl-pr">
       <div class="cmp-header">
-        <h3>📋 計劃／報告比對表（教育局 2025 中學框架 vs 周年計劃及報告）</h3>
-        <span class="cmp-stat">計劃 0 筆、報告／顯證 8 筆｜齊備 0 項、單邊 6 項</span>
+        <h3>📋 二、計劃／報告檢核表（以學校文件為本，對應《01_香港國家安全教育課程框架（2025）》）</h3>
+        <span class="cmp-stat">共檢核 6 份文件：3 份有涵蓋國安教育內容</span>
       </div>
       <div class="table-wrap">
         <table class="cmp-table">
-          <thead><tr><th style="width:28%">教育局 2025 框架要求（中學）</th><th style="width:29%">校內「計劃書」對應完整句子</th><th style="width:29%">校內「報告／顯證」對應完整句子</th><th style="width:14%;text-align:center">比對狀態</th></tr></thead>
-          <tbody><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">經濟安全</div><div class="fw-desc">教育局 2025《企業會計與財務概論科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</strong> <span>(2025-26 · 第 3 頁)</span></div><div class="cell-ref-snip">通過本科部分課程，加強同學對<mark>國情</mark>及<mark>國安</mark>的了解 ⚫ 教授&lt;香港的<mark>營商</mark>環境&gt;課題時，90%以上同學學生積極參與課堂討論香港與內地的經貿關</div></div><div class="cell-more">＋ 另有 2 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">金融安全</div><div class="fw-desc">教育局 2025《企業會計與財務概論科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 1</div><div class="fw-title">科技教育學習領域 – 企業、會計與財務概論科</div><div class="fw-desc">科技教育學習領域 – 企業、會計與財務概論科</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 2</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）1(a) 營商環境香港的營商…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）1(a) 營商環境香港的營商環境</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</strong> <span>(2025-26 · 第 3 頁)</span></div><div class="cell-ref-snip">通過本科部分課程，加強同學對<mark>國情</mark>及<mark>國安</mark>的了解 ⚫ 教授&lt;香港的<mark>營商</mark>環境&gt;課題時，90%以上同學學生積極參與課堂討論香港與內地的經貿關</div></div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">學習重點 3</div><div class="fw-title">• 分析香港的經濟發展近況及特徵➢ 在教授「香港的營商環境」課題時，藉《…</div><div class="fw-desc">• 分析香港的經濟發展近況及特徵➢ 在教授「香港的營商環境」課題時，藉《內地與香港關於建立更緊密經貿關係的安排》，帶出內地與香港之間存在十分密切的經貿關係。隨着香港融入國家發展大局，參與國家「一帶一路」建設，有助促進香港與沿綫跨越亞、歐、非三大洲不同地區的國家或經濟體，在經濟和社會等領域上的發展與合作➢ 透過學習以上課題，學生了解特區政府在維護經濟安全及金融安全中扮演的角色，明白內地與香港的經濟發展唇齒相依，不可分割，從而了解維護經濟安全及金融安全的重要性，以達致兩地共同推進發展、互惠互利的目標</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</strong> <span>(2025-26 · 第 3 頁)</span></div><div class="cell-ref-snip">通過本科部分課程，加強同學對<mark>國情</mark>及<mark>國安</mark>的了解 ⚫ 教授&lt;香港的<mark>營商</mark>環境&gt;課題時，90%以上同學學生積極參與課堂討論香港與內地的經貿關</div></div><div class="cell-more">＋ 另有 4 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">學習重點 4</div><div class="fw-title">• 評估經濟、科技、文化、自然地理、社會、政治和法律等因素如何影響商業決…</div><div class="fw-desc">• 評估經濟、科技、文化、自然地理、社會、政治和法律等因素如何影響商業決定</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 5</div><div class="fw-title">• 4.10 認識國家參與國際事務時（例如：「一帶一路」倡議、反恐、應對…</div><div class="fw-desc">• 4.10 認識國家參與國際事務時（例如：「一帶一路」倡議、反恐、應對氣候變化、應對傳染病、協助人道救援）所面對的挑戰與機遇，知道構建人類命運共同體的理念和意義，為國家對世界作出的貢獻感到自豪</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 6</div><div class="fw-title">• 相關的國家安全重點領域：金融安全、經濟安全科技教育學習領域 – 企業…</div><div class="fw-desc">• 相關的國家安全重點領域：金融安全、經濟安全科技教育學習領域 – 企業、會計與財務概論科</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</strong> <span>(2025-26 · 第 3 頁)</span></div><div class="cell-ref-snip">⚫ 中三級老師設計了「香港的經濟韌性」工作紙，當中亦有涉及<mark>國家安全</mark>部分，請同學在復活假期間完成，假後在堂上對填充題及討論問答題，有助同學進行課前預習及自行發</div></div><div class="cell-more">＋ 另有 4 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">學習重點 7</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）➢ 在教授影響商業決定的經濟…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）➢ 在教授影響商業決定的經濟因素時，讓學生明白建立健全穩定金融體系是經濟平穩健康發展的主要基礎，對融資、貿易及貿易輔助服務的發展均十分重要。透過了解及分析世界和本地發生的種種商業議題，及其如何影響營商環境以至商業活動、融資情況，從而明白一個國家或地區在經濟及金融方面的發展，會直接影響商業以至整體經濟的可持續性，故此，國家的經濟和金融安全是香港經濟長期穩定發展的前提➢ 透過學習以上課題，讓學生了解香港作為國際金融中心、以及全球最大和最重要的離岸人民幣業務中心，憑藉與內地以至全球各地的緊密連繫，經濟才得以持續發展，從而明白特區政府應致力維持內地與香港的經濟及金融穩定；</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</strong> <span>(2025-26 · 第 3 頁)</span></div><div class="cell-ref-snip">通過本科部分課程，加強同學對<mark>國情</mark>及<mark>國安</mark>的了解 ⚫ 教授&lt;香港的<mark>營商</mark>環境&gt;課題時，90%以上同學學生積極參與課堂討論香港與內地的經貿關</div></div><div class="cell-more">＋ 另有 4 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr><tr><td><div class="fw-tag">學習重點 8</div><div class="fw-title">同時以商界及社會責任的角度理解、明辨思考及評估以上</div><div class="fw-desc">同時以商界及社會責任的角度理解、明辨思考及評估以上</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><span class="cell-empty">（報告／顯證未見紀錄）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 暫無紀錄</span></td></tr><tr><td><div class="fw-tag">學習重點 9</div><div class="fw-title">課題內容，使學生自覺履行公民及國民責任，為維護經濟安全及金融安全作出貢獻</div><div class="fw-desc">課題內容，使學生自覺履行公民及國民責任，為維護經濟安全及金融安全作出貢獻</div></td><td><span class="cell-empty">（計劃書未見紀錄）</span></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</strong> <span>(2025-26 · 第 3 頁)</span></div><div class="cell-ref-snip">也可因應下年時事製作工作紙，從情感層面建立學生自覺維護<mark>國家安全</mark>的責任感。</div></div><div class="cell-more">＋ 另有 1 筆相關紀錄（見下方證據明細）</div></td><td style="text-align:center"><span class="badge badge-partial">🟡 僅見計劃或報告</span></td></tr></tbody>
+          <thead><tr><th style="width:22%">學校文件與檢核結果</th><th style="width:43%">校內文件相關例證（完整句子）</th><th style="width:35%">對應《01 總框架（2025）》相關內容</th></tr></thead>
+          <tbody><tr><td><div class="fw-tag">2025-26 · 周年報告</div><div class="fw-title">2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</div><div style="margin-top:8px"><span class="badge align-100">有相關內容</span></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>第 3 頁</strong></div><div class="cell-ref-snip">通過本科部分課程，加強同學對國情及國安的了解 ⚫ 教授&lt;香港的營商環境&gt;課題時，90%以上同學學生積極參與課堂討論香港與內地的經貿關</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>第 3 頁</strong></div><div class="cell-ref-snip">⚫ 中三級老師設計了「香港的經濟韌性」工作紙，當中亦有涉及國家安全部分，請同學在復活假期間完成，假後在堂上對填充題及討論問答題，有助同學進行課前預習及自行發</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>第 3 頁</strong></div><div class="cell-ref-snip">時,帶出香港與內地的經貿關係。 也可因應下年時事製作工作紙，從情感層面建立學生自覺維護國家安全的責任感。</div></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>4.12（《憲法》、「一國兩制」、《香港基本法》與國家安全）</strong></div><div class="cell-ref-snip">認識中央人民政府對香港特別行政區有關的國家安全事務負有根本責任</div></div></td></tr><tr><td><div class="fw-tag">2025-26 · 周年計劃</div><div class="fw-title">2025-2026 企會財科(高中) 及 基本商業科(中三)_周年計劃.pdf</div><div style="margin-top:8px"><span class="badge align-100">有相關內容</span></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>第 1 頁</strong></div><div class="cell-ref-snip">安通過本科部分課程，加強同學對國情及國安的了解 ✓ 90%以上同學學</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>第 2 頁</strong></div><div class="cell-ref-snip">2.於課堂上或課堂後完成一些有關香港內地的經貿，還有從情感層面建立學生自覺維護國家安全的責任感工作紙</div></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>4.12（《憲法》、「一國兩制」、《香港基本法》與國家安全）</strong></div><div class="cell-ref-snip">認識中央人民政府對香港特別行政區有關的國家安全事務負有根本責任</div></div></td></tr><tr><td><div class="fw-tag">2026-27 · 周年計劃</div><div class="fw-title">2026-2027 企會財科(高中)及基本商業科(中三)周年計劃.pdf</div><div style="margin-top:8px"><span class="badge align-100">有相關內容</span></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>第 1 頁</strong></div><div class="cell-ref-snip">育通過本科部分課程，加強同學對國情及國安的了解 ✓ 90%以上同學學</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>第 1 頁</strong></div><div class="cell-ref-snip">因應時事製作工作紙，從情感層面建立學生自覺維護國家安全上學期 JS3至 SS3</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>第 2 頁</strong></div><div class="cell-ref-snip">的責任感，中三可用「香港的經濟韌性」工作紙，當中亦有涉及國家安全部分，加強同學對國情及國安的了解數字</div></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>4.12（《憲法》、「一國兩制」、《香港基本法》與國家安全）</strong></div><div class="cell-ref-snip">認識中央人民政府對香港特別行政區有關的國家安全事務負有根本責任</div></div></td></tr><tr><td><div class="fw-tag">2025-27 · 學生課業顯證</div><div class="fw-title">National_Security_BAFS_SS1_Marked_生態環境安全.pdf</div><div style="margin-top:8px"><span class="badge align-0">未見相關內容</span></div></td><td><span class="cell-empty">（本文件未檢索到國家安全／國情／價值觀教育相關段落）</span></td><td><span class="cell-empty">（暫無對應《01 總框架》學習元素）</span></td></tr><tr><td><div class="fw-tag">2025-27 · 學生課業顯證</div><div class="fw-title">National_Security_BAFS_SS3_Marked_經濟安全.pdf</div><div style="margin-top:8px"><span class="badge align-0">未見相關內容</span></div></td><td><span class="cell-empty">（本文件未檢索到國家安全／國情／價值觀教育相關段落）</span></td><td><span class="cell-empty">（暫無對應《01 總框架》學習元素）</span></td></tr><tr><td><div class="fw-tag">2025-27 · 學生課業顯證</div><div class="fw-title">National_Security_Stu_FOB_F3_Marked.pdf</div><div style="margin-top:8px"><span class="badge align-0">未見相關內容</span></div></td><td><span class="cell-empty">（本文件未檢索到國家安全／國情／價值觀教育相關段落）</span></td><td><span class="cell-empty">（暫無對應《01 總框架》學習元素）</span></td></tr></tbody>
         </table>
       </div>
     </div>
 
     <div class="cmp-panel hidden" id="tbl-mtg">
       <div class="cmp-header">
-        <h3>🗒️ 會議記錄比對表（教育局 2025 中學框架 vs 科組會議紀錄）</h3>
-        <span class="cmp-stat">共 0 筆會議紀錄證據｜已記載 0 / 11 項框架內容</span>
+        <h3>🗒️ 三、會議紀錄檢核表（以學校文件為本，對應《01_香港國家安全教育課程框架（2025）》）</h3>
+        <span class="cmp-stat">共檢核 4 份會議紀錄：4 份有涵蓋國安教育討論與檢討</span>
       </div>
       <div class="table-wrap">
         <table class="cmp-table">
-          <thead><tr><th style="width:35%">教育局 2025 框架要求（中學）</th><th style="width:50%">科組「會議紀錄」對應完整句子</th><th style="width:15%;text-align:center">比對狀態</th></tr></thead>
-          <tbody><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">經濟安全</div><div class="fw-desc">教育局 2025《企業會計與財務概論科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">重點領域</div><div class="fw-title">金融安全</div><div class="fw-desc">教育局 2025《企業會計與財務概論科國家安全教育課程框架（中學）》重點領域</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 1</div><div class="fw-title">科技教育學習領域 – 企業、會計與財務概論科</div><div class="fw-desc">科技教育學習領域 – 企業、會計與財務概論科</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 2</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）1(a) 營商環境香港的營商…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）1(a) 營商環境香港的營商環境</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 3</div><div class="fw-title">• 分析香港的經濟發展近況及特徵➢ 在教授「香港的營商環境」課題時，藉《…</div><div class="fw-desc">• 分析香港的經濟發展近況及特徵➢ 在教授「香港的營商環境」課題時，藉《內地與香港關於建立更緊密經貿關係的安排》，帶出內地與香港之間存在十分密切的經貿關係。隨着香港融入國家發展大局，參與國家「一帶一路」建設，有助促進香港與沿綫跨越亞、歐、非三大洲不同地區的國家或經濟體，在經濟和社會等領域上的發展與合作➢ 透過學習以上課題，學生了解特區政府在維護經濟安全及金融安全中扮演的角色，明白內地與香港的經濟發展唇齒相依，不可分割，從而了解維護經濟安全及金融安全的重要性，以達致兩地共同推進發展、互惠互利的目標</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 4</div><div class="fw-title">• 評估經濟、科技、文化、自然地理、社會、政治和法律等因素如何影響商業決…</div><div class="fw-desc">• 評估經濟、科技、文化、自然地理、社會、政治和法律等因素如何影響商業決定</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 5</div><div class="fw-title">• 4.10 認識國家參與國際事務時（例如：「一帶一路」倡議、反恐、應對…</div><div class="fw-desc">• 4.10 認識國家參與國際事務時（例如：「一帶一路」倡議、反恐、應對氣候變化、應對傳染病、協助人道救援）所面對的挑戰與機遇，知道構建人類命運共同體的理念和意義，為國家對世界作出的貢獻感到自豪</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 6</div><div class="fw-title">• 相關的國家安全重點領域：金融安全、經濟安全科技教育學習領域 – 企業…</div><div class="fw-desc">• 相關的國家安全重點領域：金融安全、經濟安全科技教育學習領域 – 企業、會計與財務概論科</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 7</div><div class="fw-title">［第四學習階段（高中）］（2025）（舉隅）➢ 在教授影響商業決定的經濟…</div><div class="fw-desc">［第四學習階段（高中）］（2025）（舉隅）➢ 在教授影響商業決定的經濟因素時，讓學生明白建立健全穩定金融體系是經濟平穩健康發展的主要基礎，對融資、貿易及貿易輔助服務的發展均十分重要。透過了解及分析世界和本地發生的種種商業議題，及其如何影響營商環境以至商業活動、融資情況，從而明白一個國家或地區在經濟及金融方面的發展，會直接影響商業以至整體經濟的可持續性，故此，國家的經濟和金融安全是香港經濟長期穩定發展的前提➢ 透過學習以上課題，讓學生了解香港作為國際金融中心、以及全球最大和最重要的離岸人民幣業務中心，憑藉與內地以至全球各地的緊密連繫，經濟才得以持續發展，從而明白特區政府應致力維持內地與香港的經濟及金融穩定；</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 8</div><div class="fw-title">同時以商界及社會責任的角度理解、明辨思考及評估以上</div><div class="fw-desc">同時以商界及社會責任的角度理解、明辨思考及評估以上</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr><tr><td><div class="fw-tag">學習重點 9</div><div class="fw-title">課題內容，使學生自覺履行公民及國民責任，為維護經濟安全及金融安全作出貢獻</div><div class="fw-desc">課題內容，使學生自覺履行公民及國民責任，為維護經濟安全及金融安全作出貢獻</div></td><td><span class="cell-empty">（會議紀錄未見相關討論或檢討）</span></td><td style="text-align:center"><span class="badge badge-gap">⚠️ 會議未見記載</span></td></tr></tbody>
+          <thead><tr><th style="width:22%">學校會議紀錄與檢核結果</th><th style="width:43%">會議紀錄相關例證（完整句子）</th><th style="width:35%">對應《01 總框架（2025）》相關內容</th></tr></thead>
+          <tbody><tr><td><div class="fw-tag">2025-26 · 會議紀錄（6 頁 · 本機 OCR）</div><div class="fw-title">2025-2026 企業、會計與財務概論科會議記錄(第一次).pdf</div><div style="margin-top:8px"><span class="badge align-100">有相關內容</span></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>第 3 頁（OCR）</strong></div><div class="cell-ref-snip">鞏固學習習慣方面,新加入推行「反思 5 分鐘」 (Reflective 5 Minutes) 時段,於每單元後利用不同策略,鞏固學習課堂重點,反思學習內容,構建個人學習習慣。 72 建立成長思維,提升學生自信,本科措施如下:透過參加不同的商業活動,例如會計師公會會計及商業管理個案比賽、電子股壇達人校際比賽家福會等理財活動,讓學生建構成長思維,勇於面對挑戰安排舉行年宵義賣活動,向學生傳遞如何在生活層面建立和落實「行公義」和「作合宜的事」 ,藉此培育 / 加強學生的上進心及服務心。 7 · 3 加強同學對國情及國安的了解,本科措施如下:在教授 &lt; 香港的營商環境 &gt; 課題時,帶出香港與內地的經貿關係十分密切。 於課堂上或課堂後完成一些有關香港內地的經貿,還有從情感層面建立學生自覺維護國家安全的責任感 4 8 · 其他事項書商新學期登入密碼及理財活動宣傳單張會通過 BAFS 群組發放。 散會時間:中午十二時主席及紀錄簽署:日期:教務同工簽署:日期: ( 孫秋琴) ( 羅偉立) 校長簽署: 3</div></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>4.12（《憲法》、「一國兩制」、《香港基本法》與國家安全）</strong></div><div class="cell-ref-snip">認識中央人民政府對香港特別行政區有關的國家安全事務負有根本責任</div></div></td></tr><tr><td><div class="fw-tag">2025-26 · 會議紀錄（8 頁 · 本機 OCR）</div><div class="fw-title">2025-2026 企業、會計與財務概論科會議記錄(第三次).pdf</div><div style="margin-top:8px"><span class="badge align-100">有相關內容</span></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>第 5 頁（OCR）</strong></div><div class="cell-ref-snip">導賞團參觀的部分較沉悶,理財體驗活動較為有趣,提升同學對投資理財的認識,明白謹慎理財的重要。 不過每組人數較多,有部分同學沒有發揮的機會,此外沒有時間給勝出的組別作分享。 23 , 4 提升學生對國家安全教育及可持續發展的意識,本科措施如下:一已於《內地與香港關於建立更緊密經貿關係的安排》的發展帶出香港與內地的經貿關係十分密切。 從而讓學生明白維護國家經濟安全對香港經濟和營商環境的重要性。 - 於中四課堂上以始祖鳥於喜馬拉雅山放煙花作例子,探討對環境的破壞及維持生態環境安全的重要。</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>第 5 頁（OCR）</strong></div><div class="cell-ref-snip">另外,同工可於暑假購置與該科有關的課外書放於圖書館讓同學借閱。 寸論亠一一口 3 , 1 價值觀教育實施情況,如何實踐八大關注重點或不同層面學習期望的價值教育本科已從不同的層面作出價值觀教育。 例如在個人層面上,教授理財知識與生涯規劃。 在社會、國家及世界層面上,透過導賞活動了解歷史建築的活化和保育,將學科學習與社會的可持續發展相結合。</div></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>4.9（總體國家安全觀）</strong></div><div class="cell-ref-snip">加深認識國家和香港的科學和創新科技事業對維護國家安全和可持續發展的重要性安全教育日網站：</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>4.6（總體國家安全觀）</strong></div><div class="cell-ref-snip">認識維護國家主權和領土完整是國家長治久安和社會穩定的基安全觀</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>4.19（法律保障的權利與維護國家安全的義務）</strong></div><div class="cell-ref-snip">認識我國乃至世界各國人民在社會、道德、經濟、環境、科技等領域可能面臨的安全風險，並在相關議題上能夠作出明智的、合乎國家利益的決定及判斷</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>4.20（法律保障的權利與維護國家安全的義務）</strong></div><div class="cell-ref-snip">自覺履行國民責任，愛國愛港，共同維護國家主權、安全和發展利益，為國家和香港的繁榮穩定作出貢獻</div></div></td></tr><tr><td><div class="fw-tag">2025-26 · 會議紀錄（8 頁 · 本機 OCR）</div><div class="fw-title">2025-2026 企業、會計與財務概論科會議記錄(第二次).pdf</div><div style="margin-top:8px"><span class="badge align-100">有相關內容</span></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>第 6 頁（OCR）</strong></div><div class="cell-ref-snip">科主任表示,問題 3 及問題 6 的問卷調查結果相對較差。 礙於會計課題較難作預習,可加強商業部分作預習。 中三級老師設計了「香港的經濟韌性」工作紙,當中亦有涉及國家安全部分,請同學在復活假期間完成,假後在堂上對填充題及討論問答題,有助同學進行課前預習及自行發掘課外知識高中在選書閱讀方面,有一本書叫做「環遊創業」 ,配合高中同學的需要,同學只需自行研讀部分內容,然後老師在課堂上透過 Kahoot 進行測試及回饋。 若同學有興趣,可到圖書館自行借閱,發掘課外知識教學進度中三:教學內容能按課程進度,老師在考試前多做幾題練習高中:教學內容能按課程進度,但能力參差,同學的記憶力越來越短暫,通常只能夠處理過去一個月內所學的課題,而專注力亦較以往同學差。 老師需要適時適度地跟他們複習生跨科合作的活動 · 全方位學習日 · 4 月 24 日( 五) 全方位學習日當天中三級早上會到南豐紗廠,屆時會有南豐紗廠的導賞及理財教育體驗館的理財教育活動體驗 6</div></div></td><td><span class="cell-empty">（暫無對應《01 總框架》學習元素）</span></td></tr><tr><td><div class="fw-tag">2026-27 · 會議紀錄（6 頁 · 本機 OCR）</div><div class="fw-title">2026-2027 企業、會計與財務概論科會議記錄(第一次).pdf</div><div style="margin-top:8px"><span class="badge align-100">有相關內容</span></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>第 2 頁（OCR）</strong></div><div class="cell-ref-snip">leve14 或以上的比率是 27 · 0 % , leve15 或以上的比率是 8.1 % ,均低於全港,有三位同學取得 5 * 。 本科保底做得不錯,但扶中及拔尖有待改善,初步誠邀今屆獲得 5 * 的岑元心同學為下一屆同學操練過往試題,以提升優良率。 7 · 跟進國家安全教育及價值觀教育相關活動實施情況 7 · 1 中三級今年繼續使用「香港的經濟韌性」工作紙,當中亦有涉及國家安全部分,請同學在復活假期間完成,假後在堂上對填充題及討論問答題,有助同學了解國家安全。 另外,中四 &lt; 香港的營商環境 &gt; 課題時,可帶出香港與內地的經貿關係十分密切。 從而明白維護國家經濟安全對香港經濟和營商環境的重要性。</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>第 3 頁（OCR）</strong></div><div class="cell-ref-snip">使用書商有關國家安全教育的工作紙或因應時事製作工作紙,從情感層面建立學生自覺維護國家。 72 各級教學進度表內可加入某些課題能反映的價值觀,例如中小企一課,可帶出創業者的勤勞和責任感,教授該課時也讓學生學習該價值觀。 8 · 周年計劃與學校關注事項 8.1 塑造並加強閱讀文化一「閱讀萬花筒」 ,並鞏固學習習慣,本科措施如下:善用圖書館的 hyread app 閱讀老師指定的閱讀物,例如光明企業家的傳記,並在閱讀之餘完成簡單的題目。</div></div></td><td><div class="cell-ref"><div class="cell-ref-head"><strong>4.20（法律保障的權利與維護國家安全的義務）</strong></div><div class="cell-ref-snip">自覺履行國民責任，愛國愛港，共同維護國家主權、安全和發展利益，為國家和香港的繁榮穩定作出貢獻</div></div><div class="cell-ref"><div class="cell-ref-head"><strong>4.7（總體國家安全觀）</strong></div><div class="cell-ref-snip">認識總體國家安全觀的核心要義以及全面貫徹落實總體國家安全觀才能確保國家安全、人民安全</div></div></td></tr></tbody>
         </table>
       </div>
     </div>
-
-    <script>
-    let showAllCmp = false;
-    function switchCmp(btn, id) {
-      showAllCmp = false;
-      document.getElementById('btn-show-all-cmp').textContent = '展開全部三表（會議檢視）';
-      document.querySelectorAll('.cmp-tab').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('.cmp-panel').forEach(p => p.classList.toggle('hidden', p.id !== id));
-    }
-    function toggleAllCmp() {
-      showAllCmp = !showAllCmp;
-      if (showAllCmp) {
-        document.querySelectorAll('.cmp-panel').forEach(p => p.classList.remove('hidden'));
-        document.getElementById('btn-show-all-cmp').textContent = '切回單表分頁檢視';
-      } else {
-        const activeBtn = document.querySelector('.cmp-tab.active') || document.querySelector('.cmp-tab');
-        switchCmp(activeBtn, activeBtn.dataset.target);
-      }
-    }
-    </script>
-    
-  </section>
-
-  <section class="panel">
-    <h2>二、教育局重點領域覆蓋一覽與中學建議活動</h2>
-    <div class="field-grid"><span class="field-chip field-hit">✅ 經濟安全</span><span class="field-chip field-miss">⚠️ 金融安全</span></div>
-    <details class="act-box"><summary>展開教育局 2025 中學建議學與教活動舉隅（1 項）</summary><div class="act-list"><div class="act-item">（舉隅）（高中）以下僅屬舉隅，教師可因應校情及科本特色設計適合的活動，以推展國家安全教育。 課堂學習／從閱讀中學習• 安排學生閱讀二零二四年修訂 CEPA《服務貿易協議》的宣傳單張，於課堂前完成預習題，並配合「香港的營商環境」課題，於課堂分組討論（例如：「基於 CEPA 協議下內地與香港的緊密經貿關係，闡述維護兩地經濟安全的重要性」），讓學生就 CEPA 不斷發展，進一步認識內地與香港的緊密聯繫，以及兩者互惠互利的發展關係，從而了解香港特區政府推動香港的經濟發展與競爭力對維護經濟安全的重要性 延伸學習活動• 安排學生瀏覽「一帶一路」倡議網頁，讓學生了解倡議實施的背景及內容，從而明白中國在複雜多變的國際營商環境下，如何透過倡議推動橫跨亞洲、歐洲和非洲多個國家和地區的政經及人文領域合作，促進…</div></div></details>
-  </section>
-
-  <section class="panel">
-    <h2>三、本科全部校內證據明細（共 10 筆）</h2>
-    
-    <div class="filter-bar">
-      <button class="f-btn active" onclick="filterEv(this,'')">全部（10）</button>
-      <button class="f-btn" onclick="filterEv(this,'教學進度表')">教學進度表（2）</button>
-      <button class="f-btn" onclick="filterEv(this,'計劃/報告')">計劃／報告（8）</button>
-      <button class="f-btn" onclick="filterEv(this,'會議記錄')">會議記錄（0）</button>
-      <input class="search-input" type="text" id="ev-q" placeholder="搜尋關鍵字或檔名…" oninput="applyEvFilter()">
-    </div>
-    <div class="ev-list" id="ev-list"><div class="ev-card" data-bk="計劃/報告" data-search="2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf 通過本科部分課程，加強同學對國情及國安的了解 ⚫ 教授&lt;香港的營商環境&gt;課題時，90%以上同學學生積極參與課堂討論香港與內地的經貿關"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</span><span class="ev-page">· 第 3 頁</span></div><div class="ev-snippet">通過本科部分課程，加強同學對<mark>國情</mark>及<mark>國安</mark>的了解 ⚫ 教授&lt;香港的<mark>營商</mark>環境&gt;課題時，90%以上同學學生積極參與課堂討論香港與內地的經貿關</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf 安全的重要。 ⚫ 中三級老師設計了「香港的經濟韌性」工作紙，當中亦有涉及國家安全部分，請同學在復活假期間完成，假後在堂上對填充題及討論問答題，有助同學進行課前預習及自行發"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</span><span class="ev-page">· 第 3 頁</span></div><div class="ev-snippet">安全的重要。 ⚫ 中三級老師設計了「香港的經濟韌性」工作紙，當中亦有涉及<mark>國家安全</mark>部分，請同學在復活假期間完成，假後在堂上對填充題及討論問答題，有助同學進行課前預習及自行發</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf 時,帶出香港與內地的經貿關係。 也可因應下年時事製作工作紙，從情感層面建立學生自覺維護國家安全的責任感。"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 企會財科(高中) 及 基本商業科(中三)周年報告.pdf</span><span class="ev-page">· 第 3 頁</span></div><div class="ev-snippet">時,帶出香港與內地的經貿關係。 也可因應下年時事製作工作紙，從情感層面建立學生自覺維護<mark>國家安全</mark>的責任感。</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2025-2026 企會財科(高中) 及 基本商業科(中三)_周年計劃.pdf 安通過本科部分課程，加強同學對國情及國安的了解 ✓ 90%以上同學學"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 企會財科(高中) 及 基本商業科(中三)_周年計劃.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">安通過本科部分課程，加強同學對<mark>國情</mark>及<mark>國安</mark>的了解 ✓ 90%以上同學學</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2025-2026 企會財科(高中) 及 基本商業科(中三)_周年計劃.pdf 2.於課堂上或課堂後完成一些有關香港內地的經貿，還有從情感層面建立學生自覺維護國家安全的責任感工作紙"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2025-26</span><span class="ev-file">2025-2026 企會財科(高中) 及 基本商業科(中三)_周年計劃.pdf</span><span class="ev-page">· 第 2 頁</span></div><div class="ev-snippet">2.於課堂上或課堂後完成一些有關香港內地的經貿，還有從情感層面建立學生自覺維護<mark>國家安全</mark>的責任感工作紙</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2026-2027 企會財科(高中)及基本商業科(中三)周年計劃.pdf 育通過本科部分課程，加強同學對國情及國安的了解 ✓ 90%以上同學學"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2026-27</span><span class="ev-file">2026-2027 企會財科(高中)及基本商業科(中三)周年計劃.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">育通過本科部分課程，加強同學對<mark>國情</mark>及<mark>國安</mark>的了解 ✓ 90%以上同學學</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2026-2027 企會財科(高中)及基本商業科(中三)周年計劃.pdf 因應時事製作工作紙，從情感層面建立學生自覺維護國家安全上學期 js3至 ss3"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2026-27</span><span class="ev-file">2026-2027 企會財科(高中)及基本商業科(中三)周年計劃.pdf</span><span class="ev-page">· 第 1 頁</span></div><div class="ev-snippet">因應時事製作工作紙，從情感層面建立學生自覺維護<mark>國家安全</mark>上學期 JS3至 SS3</div></div><div class="ev-card" data-bk="計劃/報告" data-search="2026-2027 企會財科(高中)及基本商業科(中三)周年計劃.pdf 的責任感，中三可用「香港的經濟韌性」工作紙，當中亦有涉及國家安全部分，加強同學對國情及國安的了解數字"><div class="ev-head"><span class="pill pill-ok">計劃/報告</span><span class="pill">報告</span><span class="pill">2026-27</span><span class="ev-file">2026-2027 企會財科(高中)及基本商業科(中三)周年計劃.pdf</span><span class="ev-page">· 第 2 頁</span></div><div class="ev-snippet">的責任感，中三可用「香港的經濟韌性」工作紙，當中亦有涉及<mark>國家安全</mark>部分，加強同學對<mark>國情</mark>及<mark>國安</mark>的了解數字</div></div><div class="ev-card" data-bk="教學進度表" data-search="2025-26 bafs proposed teaching schedule_f3.pdf undermine existing advantages, as well as strategies to respond. *national security education 1 questioning ✧ worksheet 6."><div class="ev-head"><span class="pill pill-ok">教學進度表</span><span class="pill">計劃</span><span class="pill">2025-26</span><span class="ev-file">2025-26 BAFS Proposed Teaching Schedule_F3.pdf</span><span class="ev-page">· 第 2 頁</span></div><div class="ev-snippet">undermine existing advantages, as well as strategies to respond. *<mark>National Security</mark> Education 1 Questioning ✧ Worksheet 6.</div></div><div class="ev-card" data-bk="教學進度表" data-search="2026-27 bafs proposed teaching schedule_f3.pdf undermine existing advantages, as well as strategies to respond. *national security education 1 questioning ✧ worksheet 6."><div class="ev-head"><span class="pill pill-ok">教學進度表</span><span class="pill">計劃</span><span class="pill">2026-27</span><span class="ev-file">2026-27 BAFS Proposed Teaching Schedule_F3.pdf</span><span class="ev-page">· 第 2 頁</span></div><div class="ev-snippet">undermine existing advantages, as well as strategies to respond. *<mark>National Security</mark> Education 1 Questioning ✧ Worksheet 6.</div></div></div>
-    <script>
-    let curBk = '';
-    function filterEv(btn, bk) {
-      curBk = bk;
-      btn.parentElement.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      applyEvFilter();
-    }
-    function applyEvFilter() {
-      const q = (document.getElementById('ev-q').value || '').trim().toLowerCase();
-      document.querySelectorAll('#ev-list .ev-card').forEach(el => {
-        const okBk = !curBk || el.dataset.bk === curBk;
-        const okQ = !q || el.dataset.search.includes(q);
-        el.classList.toggle('hidden', !(okBk && okQ));
-      });
-    }
-    </script>
-    
   </section>
 </main>
+
+<script>
+let showAllCmp = false;
+function switchCmp(btn, id) {
+  showAllCmp = false;
+  document.getElementById('btn-show-all-cmp').textContent = '展開全部三表（會議檢視）';
+  document.querySelectorAll('.cmp-tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.cmp-panel').forEach(p => p.classList.toggle('hidden', p.id !== id));
+}
+function toggleAllCmp() {
+  showAllCmp = !showAllCmp;
+  if (showAllCmp) {
+    document.querySelectorAll('.cmp-panel').forEach(p => p.classList.remove('hidden'));
+    document.getElementById('btn-show-all-cmp').textContent = '切回單表分頁檢視';
+  } else {
+    const activeBtn = document.querySelector('.cmp-tab.active') || document.querySelector('.cmp-tab');
+    switchCmp(activeBtn, activeBtn.dataset.target);
+  }
+}
+function filterLevel(panelId, lv, btn) {
+  const panel = document.getElementById(panelId);
+  panel.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  panel.querySelectorAll('tr.data-row').forEach(tr => {
+    tr.classList.toggle('hidden', lv !== 'all' && tr.dataset.lv !== lv);
+  });
+}
+</script>
 </body>
 </html>
