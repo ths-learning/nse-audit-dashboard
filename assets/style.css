@@ -629,3 +629,34 @@ tr.row-lv-0   td:first-child { border-left: 4px solid #dc2626; }
 }
 .pdca-title { font-size: 0.95rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
 .pdca-desc { font-size: 0.83rem; color: #334155; line-height: 1.58; }
+
+/* === Framework-First Master Table === */
+.fw-master-tbl th, .fw-master-tbl td { padding: 13px 12px; font-size: 0.88rem; vertical-align: top; }
+.fw-cat-col { background: #fbfdff; }
+.fw-cat-name { font-size: 0.81rem; color: #334155; font-weight: 600; margin-top: 6px; line-height: 1.45; }
+.fw-idx-tag { font-size: 0.74rem; color: var(--muted); margin-top: 5px; font-weight: 600; }
+.fw-elem-text { font-weight: 700; color: var(--navy); line-height: 1.58; font-size: 0.9rem; }
+.fw-cov-meta { margin-top: 8px; }
+.fw-kla-group {
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #e2e8f0;
+}
+.fw-kla-group:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.fw-kla-head { margin-bottom: 5px; }
+.fw-subj-ul { margin: 0 0 0 18px; padding: 0; }
+.fw-subj-ul > li { margin-bottom: 6px; color: #1e293b; line-height: 1.58; }
+.fw-subj-ul > li:last-child { margin-bottom: 0; }
+.fw-sub-ul { margin: 4px 0 2px 16px; padding: 0; list-style-type: circle; }
+.fw-sub-ul > li { margin-bottom: 4px; color: #334155; font-size: 0.85rem; line-height: 1.52; }
+.grade-pill {
+  display: inline-block;
+  padding: 0px 6px;
+  border-radius: 5px;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin: 0 2px;
+}
